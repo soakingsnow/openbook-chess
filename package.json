@@ -1,0 +1,27 @@
+{
+  "name": "openbook-chess",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, open-source chess opening trainer (繁體中文 / English)",
+  "license": "MIT",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "dev": "npm run data && vite --host",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "npm run data && vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
+    "chess.js": "^1.4.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

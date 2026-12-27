@@ -1,0 +1,93 @@
+id: scandinavian
+order: 24
+side: black
+level: 1
+eco: B01
+name.en: Scandinavian Defence
+name.zh: 斯堪地那維亞防禦
+intro.en: Challenge e4 on move one and reach your set-up almost every game. Very little theory to remember.
+intro.zh: 第一步就挑戰 e4，幾乎每盤都能走到自己熟悉的陣型。要背的理論很少。
+match: e4 d5
+
+## 1
+id: main
+name.en: Main line 3...Qa5
+name.zh: 主線 3...Qa5
+plan.en: Castle long or short, keep c6–e6 solid, and trade pieces. The ...c5 break frees you.
+plan.zh: 長短易位皆可，保持 c6–e6 的穩固，多換子。...c5 突破能解放局面。
+1. e4
+d5 {No waiting: attack e4. | 不等待，直接攻擊 e4。}
+2. exd5
+Qxd5 {Recapture. | 吃回。}
+3. Nc3
+Qa5 {Out of reach, with a pin on c3 later. | 避開攻擊，之後可牽制 c3。}
+4. d4
+Nf6 {Develop. | 出子。}
+5. Nf3
+c6 {Gives the queen a retreat and guards d5. | 替后留退路並守 d5。}
+6. Bc4
+Bf5 {Bishop out before ...e6. | 在 ...e6 前先出象。}
+7. Bd2
+e6 {Solid shell. | 穩固外殼。}
+8. Nd5 {Discovers an attack on the queen. | 閃擊后。}
+Qd8 {The simplest retreat. | 最簡單的退路。}
+9. Nxf6+
+Qxf6 {Active and keeps your pawns healthy. | 活躍，而且兵形健康。}
+10. Qe2
+Nd7 {Ready to castle long. | 準備長易位。}
+
+## 2
+id: nf3
+name.en: 3.Nf3 Bg4
+name.zh: 3.Nf3 Bg4
+plan.en: Your rook already presses d4. Play ...e6 or ...e5 and attack.
+plan.zh: 你的車已經壓迫 d4。走 ...e6 或 ...e5 展開攻勢。
+1. e4 d5 2. exd5 Qxd5
+3. Nf3 {Doesn't attack the queen, so use the time. | 沒有攻后，所以好好利用時間。}
+Bg4 {Pin at once. | 立刻牽制。}
+4. Be2
+Nc6 {Pressure on d4. | 對 d4 施壓。}
+5. d4
+O-O-O {King safe and the rook on the d-file in one move. | 一步完成入堡，車也到 d 線。}
+6. Be3
+Nf6 {Finish development. | 完成出子。}
+7. O-O
+Qf5 {Avoids c4 and joins the kingside. | 避開 c4，並轉向王翼。}
+
+## 3
+id: e5
+name.en: 2.e5: a better French
+name.zh: 2.e5：更好的法蘭西
+plan.en: It's a French with your bishop outside. Play ...Qb6, ...Nge7 and press d4.
+plan.zh: 等於象在外面的法蘭西。走 ...Qb6、...Nge7，壓迫 d4。
+1. e4 d5
+2. e5 {Avoids the trade but gives you everything you want. | 避開交換，卻給了你想要的一切。}
+Bf5 {The bishop gets out for free. | 象免費出來。}
+3. d4
+e6 {Solid chain. | 穩固兵鏈。}
+4. Nf3
+c5 {Attack the base. | 攻擊根部。}
+5. c3
+Nc6 {More pressure; you are already equal. | 增加壓力，已經均勢。}
+
+## 4
+id: bdg
+name.en: Blackmar-Diemer Gambit 2.d4
+name.zh: 布萊克馬-迪默棄兵 2.d4
+plan.en: You are a pawn up. Watch for Qh4 and Bh6, play ...Bg4 or ...Nb4, and trade pieces.
+plan.zh: 你多一兵。小心 Qh4 和 Bh6，走 ...Bg4 或 ...Nb4 並換子。
+1. e4 d5
+2. d4
+dxe4 {Take it. | 吃掉。}
+3. Nc3
+Nf6 {Protects e4. | 保護 e4。}
+4. f3
+exf3 {Accept the gambit. | 接受棄兵。}
+5. Nxf3
+g6 {Best shelter against the attack. | 對付攻勢最好的防護。}
+6. Bc4
+Bg7 {Guards the king. | 守護王。}
+7. O-O
+O-O {King safe. | 王安全。}
+8. Qe1 {Heads for h4. | 目標 h4。}
+Nc6 {Hits d4 before the attack arrives. | 在攻勢到來前先打 d4。}

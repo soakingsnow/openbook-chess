@@ -1,0 +1,101 @@
+id: nimzo-indian
+order: 28
+side: black
+level: 3
+eco: E20–E59
+name.en: Nimzo-Indian Defence
+name.zh: 尼姆佐-印度防禦
+intro.en: Pin the c3-knight and fight for e4 with pieces, not pawns. You often give a bishop to wreck White's pawns.
+intro.zh: 牽制 c3 馬，用子力而非兵來爭奪 e4。常常用象換馬，破壞白方兵形。
+match: d4 Nf6 c4 e6 Nc3 Bb4; d4 Nf6 c4 e6 Nc3
+
+## 1
+id: rubinstein
+name.en: Rubinstein 4.e3
+name.zh: 魯賓斯坦 4.e3
+plan.en: Attack the hanging centre: ...e5, ...b6–Bb7 and ...Rd8.
+plan.zh: 攻擊白方中心：...e5、...b6–Bb7、...Rd8。
+1. d4
+Nf6 {Controls e4. | 控制 e4。}
+2. c4
+e6 {Opens the f8-bishop. | 打開 f8 象。}
+3. Nc3 {Wants e4. | 想推 e4。}
+Bb4 {Pin: e4 is stopped. | 牽制，阻止 e4。}
+4. e3
+O-O {Castle first, decide later. | 先入堡，之後再決定。}
+5. Bd3
+d5 {Claim the centre. | 佔據中心。}
+6. Nf3
+c5 {Hit d4. | 攻擊 d4。}
+7. O-O
+Nc6 {More pressure. | 增加壓力。}
+8. a3
+Bxc3 {Give the bishop for structure. | 用象換兵形優勢。}
+9. bxc3
+dxc4 {Make the bishop move twice. | 讓象再走一次。}
+10. Bxc4
+Qc7 {Eyes c4 and supports ...e5. | 盯住 c4，並支援 ...e5。}
+
+## 2
+id: qc2
+name.en: Classical 4.Qc2
+name.zh: 古典 4.Qc2
+plan.en: White has two bishops but slower development. Play ...c5, ...Rc8 and control e4.
+plan.zh: 白方有雙象但出子較慢。走 ...c5、...Rc8，控制 e4。
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+4. Qc2 {Avoids doubled pawns. | 避免疊兵。}
+O-O {Castle. | 入堡。}
+5. a3
+Bxc3+ {Trade without losing time. | 直接換，不浪費時間。}
+6. Qxc3
+b6 {The other bishop takes the long diagonal. | 另一個象佔長斜線。}
+7. Bg5
+Bb7 {Controls e4. | 控制 e4。}
+8. e3
+d6 {Keeps pieces out of e5. | 不讓白子進 e5。}
+9. f3
+Nbd7 {Flexible, ready for ...c5. | 靈活，準備 ...c5。}
+
+## 3
+id: samisch
+name.en: Sämisch 4.a3
+name.zh: 薩米施 4.a3
+plan.en: The c4-pawn is a permanent target: ...Na5, ...Qc8–a6 or ...Rc8. Block the kingside with ...f5.
+plan.zh: c4 兵是永久目標：...Na5、...Qc8–a6 或 ...Rc8。王翼用 ...f5 擋住。
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+4. a3 {Forces the exchange. | 強迫兌換。}
+Bxc3+ {Gladly. | 樂意之至。}
+5. bxc3
+c5 {Fixes the doubled pawns. | 固定疊兵。}
+6. e3
+Nc6 {Heads for a5. | 之後去 a5。}
+7. Bd3
+O-O {King safe. | 王安全。}
+8. Ne2
+b6 {Prepares ...Ba6. | 準備 ...Ba6。}
+9. e4
+Ne8 {Avoids Bg5 and prepares ...f5. | 避開 Bg5，準備 ...f5。}
+10. O-O
+Ba6 {Targets c4. | 瞄準 c4。}
+
+## 4
+id: nf3
+name.en: 4.Nf3 with Bg5
+name.zh: 4.Nf3 接 Bg5
+plan.en: Solid and active: ...Nd7, ...f5 and long castling if White attacks.
+plan.zh: 穩固又積極：...Nd7、...f5，必要時長易位。
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+4. Nf3
+b6 {Control e4 from b7. | 從 b7 控制 e4。}
+5. Bg5
+h6 {Ask the bishop. | 質問象。}
+6. Bh4
+Bb7 {In place. | 就位。}
+7. e3
+g5 {Break the pin with energy. | 主動解除牽制。}
+8. Bg3
+Ne4 {The dream square; hits c3 and g3. | 夢想位置，同時攻擊 c3 和 g3。}
+9. Qc2
+Bxc3+ {Damage the pawns. | 破壞兵形。}
+10. bxc3
+d6 {Solid. The knight on e4 is excellent. | 穩固，e4 的馬非常強。}

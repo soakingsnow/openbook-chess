@@ -1,0 +1,84 @@
+id: english
+order: 11
+side: white
+level: 2
+eco: A10–A39
+name.en: English Opening
+name.zh: 英國式開局
+intro.en: Control the centre from the side with c4, g3 and Bg2. Strategic, flexible, and few opponents know it well.
+intro.zh: 用 c4、g3、Bg2 從側面控制中心。偏重戰略、變化靈活，熟悉的對手不多。
+match: c4
+
+## 1
+id: reversed-dragon
+name.en: Reversed Dragon (...e5, ...d5)
+name.zh: 反向龍式（...e5、...d5）
+plan.en: A Sicilian Dragon with an extra move. Expand with b4–b5, put a rook on c1 and a knight on c5 or e4.
+plan.zh: 等於多一步的西西里龍式。用 b4–b5 擴張，車放 c1，馬放 c5 或 e4。
+1. c4 {Controls d5 from the wing. | 從側翼控制 d5。}
+e5 {Takes the centre: a Sicilian with colours reversed. | 佔中心，等於顏色對調的西西里。}
+2. Nc3 {More control of d5. | 加強控制 d5。}
+Nf6
+3. Nf3 {Attacks e5. | 攻擊 e5。}
+Nc6
+4. g3 {The bishop belongs on the long diagonal. | 象應該放在長斜線上。}
+d5
+5. cxd5 {Trade a side pawn for a centre pawn. | 用側翼兵換中心兵。}
+Nxd5
+6. Bg2 {Pressure on d5 and b7. | 對 d5 和 b7 施壓。}
+Nb6
+7. O-O {Safe king. | 王安全。}
+Be7
+8. d3 {Opens the c1-bishop and controls e4. | 打開 c1 象並控制 e4。}
+O-O
+9. a3 {Prepares b4. | 準備 b4。}
+Be6
+10. b4 {Gains space and threatens b5. | 搶空間並威脅 b5。}
+
+## 2
+id: symmetrical
+name.en: Symmetrical 1...c5
+name.zh: 對稱變化 1...c5
+plan.en: Slightly more space. Play Bd2 or Bg5, Rac1, b3 and press on the queenside and the long diagonal.
+plan.zh: 空間略大。走 Bd2 或 Bg5、Rac1、b3，對后翼和長斜線施壓。
+1. c4
+c5 {Copies you. | 模仿你。}
+2. Nc3 {Watches d5. | 控制 d5。}
+Nc6
+3. g3 {Long diagonal again. | 同樣準備長斜線。}
+g6
+4. Bg2 {In place. | 就位。}
+Bg7
+5. Nf3 {Prepares d4. | 準備 d4。}
+Nf6
+6. O-O {King safe. | 王安全。}
+O-O
+7. d4 {You move first, so you break first. | 你先走，所以你先突破。}
+cxd4
+8. Nxd4 {A central knight. | 馬到中心。}
+Nxd4
+9. Qxd4 {Queen in the centre; discovered attacks are not dangerous yet. | 后到中心，暫時不怕閃擊。}
+d6
+10. Qd3 {Step out of the g7-bishop's line in good time. | 及時離開 g7 象的火線。}
+
+## 3
+id: botvinnik
+name.en: Botvinnik set-up with e4
+name.zh: 波特維尼克陣型：e4
+plan.en: You have a grip on d5. Continue with Be3, Qd2, then f4 or b4 depending on where Black plays.
+plan.zh: 你牢牢控制 d5。接著 Be3、Qd2，再依黑方動向選擇 f4 或 b4。
+1. c4 e5 2. Nc3
+Nc6
+3. g3 {Prepares Bg2. | 準備 Bg2。}
+g6
+4. Bg2 {Controls d5. | 控制 d5。}
+Bg7
+5. e4 {The Botvinnik clamp: Black can hardly ever play ...d5. | 波特維尼克封鎖：黑方很難再推 ...d5。}
+d6
+6. Nge2 {Here, so the f-pawn stays free. | 放 e2，讓 f 兵保持自由。}
+Nge7
+7. d3 {Solid and opens the bishop. | 穩固，並打開象。}
+O-O
+8. O-O {Ready for both wings. | 兩翼都準備好了。}
+Be6
+9. Nd5 {Occupy the hole you created. | 佔據你製造的強格。}

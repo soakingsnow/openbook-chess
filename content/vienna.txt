@@ -1,0 +1,92 @@
+id: vienna
+order: 6
+side: white
+level: 1
+eco: C25–C29
+name.en: Vienna Game
+name.zh: 維也納開局
+intro.en: Delay Nf3 so the f-pawn can attack. Very dangerous at club level because natural replies often go wrong.
+intro.zh: 先不走 Nf3，讓 f 兵可以進攻。在業餘對局中非常危險，因為黑方自然的應手常常出錯。
+match: e4 e5 Nc3
+
+## 1
+id: gambit
+name.en: Vienna Gambit, best defence 3...d5
+name.zh: 維也納棄兵：最佳防守 3...d5
+plan.en: The f-file is half-open and your bishop points at h7. Look for Ng5, Qh5 and pressure on f6.
+plan.zh: f 線半開放，象指向 h7。伺機走 Ng5、Qh5，並對 f6 施壓。
+1. e4 {Takes the centre. | 佔中心。}
+e5
+2. Nc3 {Protects e4 first, keeping the f-pawn free. | 先保護 e4，並保留 f 兵的自由。}
+Nf6
+3. f4 {The Vienna Gambit: attacks e5 and opens the f-file. | 維也納棄兵：攻擊 e5，準備打開 f 線。}
+d5 {The correct reply: strike in the centre. | 正確應手：在中心反擊。}
+4. fxe5 {Take and attack the knight. | 吃兵並攻馬。}
+Nxe4
+5. Nf3 {Calm development; White is ready for d4. | 冷靜出子，準備 d4。}
+Be7
+6. d4 {Supports e5 and opens the bishops. | 支援 e5，並打開雙象。}
+O-O
+7. Bd3 {Challenges the strong e4-knight. | 挑戰 e4 的強馬。}
+f5 {Supports the knight. | 支援馬。}
+8. exf6 {En passant, before Black gets settled. | 吃過路兵，不讓黑方站穩。}
+Bxf6
+9. O-O {All set. The f1-rook is already on a useful file. | 就緒，f1 車已在有用的線上。}
+
+## 2
+id: accepted
+name.en: Accepted 3...exf4?
+name.zh: 接受棄兵 3...exf4?
+plan.en: You have the centre and more development. Take f4 back with the bishop, castle and use the space.
+plan.zh: 你有中心，出子也快。用象吃回 f4、入堡，發揮空間優勢。
+1. e4 e5 2. Nc3 Nf6 3. f4
+exf4 {A very natural reply, and a mistake. | 看起來很自然的應手，但其實是錯的。}
+4. e5 {The knight has no good square. | 馬沒有好格子可去。}
+Ng8 {Back home; Black has wasted two moves. | 只好回家，黑方浪費了兩步。}
+5. Nf3 {Stops ...Qh4+ and develops. | 防止 ...Qh4+ 並出子。}
+d6
+6. d4 {A dream centre. | 夢幻中心。}
+dxe5
+7. Qe2 {Uses the pin on the e-file to win e5 back. | 利用 e 線的牽制拿回 e5。}
+Be7
+8. Qxe5 {Strong central queen; f4 falls next. | 后佔中心，下一個就是 f4 兵。}
+
+## 3
+id: qg4
+name.en: 2...Nc6 3.Bc4 Bc5 4.Qg4
+name.zh: 2...Nc6 3.Bc4 Bc5 4.Qg4
+plan.en: Black has weakened the dark squares. Use Bg5 or Bh6, f4, and the knight jump to d5.
+plan.zh: 黑方的黑格變弱了。利用 Bg5 或 Bh6、f4，以及馬跳 d5。
+1. e4 e5 2. Nc3
+Nc6
+3. Bc4 {Aims at f7. | 瞄準 f7。}
+Bc5
+4. Qg4 {Surprising and strong: attacks g7. | 出人意料又有力：攻擊 g7。}
+g6 {The best practical defence. | 實戰中最好的防守。}
+5. Qf3 {Switches to f7: mate is threatened. | 轉攻 f7，威脅將死。}
+Nf6
+6. Nge2 {Develops and keeps the f-pawn free. | 出子，並保留 f 兵。}
+d6
+7. d3 {Opens the c1-bishop towards g5. | 打開 c1 象，指向 g5。}
+Bg4
+8. Qg3 {Steps away and keeps an eye on the kingside. | 后讓開，仍盯著王翼。}
+
+## 4
+id: trap
+name.en: The 4...Qf6? trap
+name.zh: 4...Qf6? 陷阱
+plan.en: Black's queen is short of squares and c7 hangs. The next threats are c3, winning the queen, and Nxc7.
+plan.zh: 黑后快沒有格子可走，c7 也掛著。接下來威脅 c3 捉后，以及 Nxc7。
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4
+Qf6 {Defends g7 and threatens mate on f2. It looks perfect. | 保護 g7 又威脅 f2 將死，看起來很完美。}
+5. Nd5 {Ignore f2! The knight attacks the queen and c7. | 不理 f2！馬同時攻擊后和 c7。}
+Qxf2+
+6. Kd1 {Your king is fine here; Black's isn't. | 你的王在這裡很安全，黑王卻不是。}
+Kf8 {Protects g7. | 保護 g7。}
+7. Nh3 {Develops by attacking the queen. | 出子攻后。}
+Qd4
+8. d3 {Protects c4 and threatens c3. | 保護 c4，威脅 c3 捉后。}
+d6
+9. Qf3 {Threatens discovered attacks down the f-file. | 準備在 f 線上發動閃擊。}
+Bxh3
+10. Rf1 {Better than recapturing: f7 is about to collapse. | 比吃回更強：f7 即將崩潰。}

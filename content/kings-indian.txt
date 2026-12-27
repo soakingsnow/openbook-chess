@@ -1,0 +1,127 @@
+id: kings-indian
+order: 25
+side: black
+level: 3
+eco: E60–E99
+name.en: King's Indian Defence
+name.zh: 王翼印度防禦
+intro.en: Let White build the centre, then attack it, and often the white king. One set-up against nearly every 1.d4 line.
+intro.zh: 先讓白方建中心，再攻擊它，常常連白王一起攻。幾乎所有 1.d4 變化都用同一個陣型。
+match: d4 Nf6 c4 g6; d4 Nf6 Nf3 g6; d4 Nf6 Bf4 g6
+
+## 1
+id: mar-del-plata
+name.en: Classical: Mar del Plata attack
+name.zh: 古典：馬德普拉塔攻擊
+plan.en: Pawn storm: ...Ng6, ...h5, ...g4, ...Rf7–g7. White breaks through on the c-file, so be quick.
+plan.zh: 兵的風暴：...Ng6、...h5、...g4、...Rf7–g7。白方會從 c 線突破，所以動作要快。
+1. d4
+Nf6 {Controls e4 and stays flexible. | 控制 e4 並保持靈活。}
+2. c4
+g6 {The bishop goes to g7. | 象要到 g7。}
+3. Nc3
+Bg7 {Aims at d4 and the long diagonal. | 瞄準 d4 和長斜線。}
+4. e4 {White takes everything. | 白方佔據整個中心。}
+d6 {Prevents e5 and prepares your own ...e5. | 防止 e5，並準備自己的 ...e5。}
+5. Nf3
+O-O {King safe first. | 先顧王。}
+6. Be2
+e5 {The main break. Winning a pawn with dxe5 leads to nothing. | 核心突破。白方 dxe5 想贏兵也得不到什麼。}
+7. O-O
+Nc6 {Forces White to decide in the centre. | 逼白方在中心表態。}
+8. d5 {Closes the centre. | 封閉中心。}
+Ne7 {The knight heads for the kingside. | 馬轉向王翼。}
+9. Ne1
+Nd7 {Clears the way for the f-pawn. | 替 f 兵讓路。}
+10. Be3
+f5 {The attack begins. | 進攻開始。}
+11. f3
+f4 {Gain space with tempo on the bishop. | 攻象並搶空間。}
+12. Bf2
+g5 {Full pawn storm. Next ...Ng6 and ...h5. | 全面兵風暴，接著 ...Ng6、...h5。}
+
+## 2
+id: fianchetto
+name.en: Fianchetto 4.g3
+name.zh: 側翼出象變化 4.g3
+plan.en: White's king is safer here, so play in the centre: ...exd4, ...Re8 and ...Nc5 against e4.
+plan.zh: 白王較安全，所以在中心作戰：...exd4、...Re8、...Nc5 攻擊 e4。
+1. d4 Nf6 2. c4 g6
+3. Nf3
+Bg7 {As always. | 一如往常。}
+4. g3
+O-O {King safe. | 王安全。}
+5. Bg2
+d6 {Prepares ...e5. | 準備 ...e5。}
+6. O-O
+Nbd7 {Supports ...e5. | 支援 ...e5。}
+7. Nc3
+e5 {Your share of the centre. | 拿下你的中心。}
+8. e4
+c6 {Controls d5 and opens a path for the queen. | 控制 d5，並替后開路。}
+9. h3
+Qb6 {Pressure on d4 and b2. | 對 d4 和 b2 施壓。}
+
+## 3
+id: samisch
+name.en: Sämisch 5.f3
+name.zh: 薩米施變化 5.f3
+plan.en: Open the e-file with ...exd5 and ...Re8. The h4-pawn keeps White tied up.
+plan.zh: 用 ...exd5、...Re8 打開 e 線。h4 兵讓白方綁手綁腳。
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6
+5. f3 {A rock-solid centre, but f3 is taken from the knight. | 中心極穩，但馬失去了 f3。}
+O-O {Castle. | 入堡。}
+6. Be3
+c5 {Attack the dark squares. It's a pawn sacrifice, and a good one. | 攻擊黑格。這是棄兵，而且很值得。}
+7. Nge2
+Nc6 {Hit d4 again. | 再打 d4。}
+8. d5
+Ne5 {A strong square for the knight. | 馬的強大位置。}
+9. Ng3
+h5 {Threatens ...h4. | 威脅 ...h4。}
+10. Be2
+h4 {Push the knight back. | 把馬趕回去。}
+11. Nf1
+e6 {Now open the centre. | 現在打開中心。}
+
+## 4
+id: four-pawns
+name.en: Four Pawns Attack 5.f4
+name.zh: 四兵攻擊 5.f4
+plan.en: Pressure e4 with ...Re8 and trade on f3. White's big centre becomes a target.
+plan.zh: 用 ...Re8 壓迫 e4，並在 f3 換子。白方大中心會變成目標。
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6
+5. f4 {Maximum greed in the centre. | 中心極度貪心。}
+O-O {Don't panic; castle. | 別慌，先入堡。}
+6. Nf3
+c5 {Hit it from the side. | 從側面打擊。}
+7. d5
+e6 {And from the front. | 再從正面打擊。}
+8. Be2
+exd5 {Open the e-file. | 打開 e 線。}
+9. cxd5
+Bg4 {Trade the knight that supports e5. | 換掉支援 e5 的馬。}
+10. O-O
+Nbd7 {Controls e5; next ...Re8. | 控制 e5，接著 ...Re8。}
+
+## 5
+id: london
+name.en: Against the London 2.Bf4
+name.zh: 對付倫敦系統 2.Bf4
+plan.en: Black is fully equal. After a queen trade your a-file is open; otherwise play ...Nc6 and ...cxd4.
+plan.zh: 黑方完全均勢。換后之後你的 a 線打開；不換就走 ...Nc6、...cxd4。
+1. d4 Nf6
+2. Bf4
+g6 {Make the f4-bishop hit a wall later. | 讓 f4 的象之後撞牆。}
+3. e3
+Bg7 {Long diagonal. | 長斜線。}
+4. Nf3
+O-O {King safe. | 王安全。}
+5. Be2
+d6 {Takes e5 away. | 控制 e5。}
+6. h3
+c5 {Hit d4. | 攻擊 d4。}
+7. c3
+Qb6 {Attack b2, the London's soft spot. | 攻擊 b2，倫敦系統的弱點。}
+8. Qb3
+Be6 {Develops with tempo on the queen. | 攻后出子。}

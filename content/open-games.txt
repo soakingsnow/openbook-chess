@@ -1,0 +1,181 @@
+id: open-games
+order: 23
+side: black
+level: 1
+eco: C20–C99
+name.en: 1...e5 against everything
+name.zh: 1...e5 應付一切
+intro.en: The classical reply to 1.e4. One answer for each White try: Italian, Ruy Lopez, Scotch, King's Gambit, Vienna, and the beginner queen raid.
+intro.zh: 對付 1.e4 的古典應法。每種白方走法都有一個答案：義大利、西班牙、蘇格蘭、王翼棄兵、維也納，以及新手的早出后。
+match: e4 e5
+
+## 1
+id: scholar
+name.en: Early queen 2.Qh5
+name.zh: 早出后 2.Qh5
+plan.en: You are ahead in development. Castle, play ...Nd4 or ...Na5, and punish the wandering queen.
+plan.zh: 你出子領先。入堡、走 ...Nd4 或 ...Na5，懲罰亂跑的后。
+1. e4
+e5 {Equal share of the centre. | 平分中心。}
+2. Qh5 {Attacks e5 and dreams of mate on f7. | 攻擊 e5，並夢想 f7 將死。}
+Nc6 {Protect e5 calmly. | 冷靜保護 e5。}
+3. Bc4 {Threatens Qxf7 mate! | 威脅 Qxf7 將死！}
+g6 {Stops mate and chases the queen. | 擋住將死並趕后。}
+4. Qf3 {Threatens mate again. | 再次威脅將死。}
+Nf6 {Blocks with development. | 用出子來擋。}
+5. Ne2
+Bg7 {A great diagonal. | 絕佳的斜線。}
+6. Nbc3
+d6 {Opens the c8-bishop. | 打開 c8 象。}
+7. d3
+Bg4 {Hits the queen again. You are clearly fine. | 再次攻后，你的局面很舒服。}
+
+## 2
+id: italian
+name.en: Italian 3.Bc4, quiet 4.d3
+name.zh: 義大利 3.Bc4，安靜的 4.d3
+plan.en: Mirror White's plan: ...Be6, ...Nh5 or ...d5 when it works.
+plan.zh: 和白方類似的計畫：...Be6、...Nh5，時機到了推 ...d5。
+1. e4 e5
+2. Nf3
+Nc6 {Protects e5. | 保護 e5。}
+3. Bc4
+Nf6 {Active: attacks e4. | 積極：攻擊 e4。}
+4. d3 {The quiet line. | 安靜的走法。}
+Bc5 {Best square for the bishop. | 象的最佳位置。}
+5. c3
+d6 {Supports e5 and c5. | 支援 e5 和 c5。}
+6. O-O
+O-O {King safe. | 王安全。}
+7. Re1
+a6 {Room on a7 for the bishop. | 替象準備 a7。}
+8. Bb3
+Ba7 {Out of reach of d4. | 不怕 d4 攻擊。}
+9. h3
+h6 {Stops Bg5. | 防止 Bg5。}
+10. Nbd2
+Re8 {Supports e5 against d4. | 支援 e5，面對 d4。}
+
+## 3
+id: ng5
+name.en: Italian 4.Ng5: how to survive
+name.zh: 義大利 4.Ng5：如何應付
+plan.en: You gave a pawn for fast development. Castle, play ...Re8 or ...Bf5, and keep the initiative.
+plan.zh: 你用一兵換到快速出子。入堡、走 ...Re8 或 ...Bf5，保持主動。
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6
+4. Ng5 {Attacks f7 twice. | 兩個子攻擊 f7。}
+d5 {The only good defence. | 唯一的好防守。}
+5. exd5
+Na5 {Important! 5...Nxd5? allows Nxf7 or d4 with an attack. | 重要！5...Nxd5? 會遭到 Nxf7 或 d4 的攻擊。}
+6. Bb5+
+c6 {Gambit a pawn for time. | 棄兵換時間。}
+7. dxc6
+bxc6 {Hits the bishop. | 攻擊象。}
+8. Be2
+h6 {Kick the knight. | 趕馬。}
+9. Nf3
+e4 {Kick it again. | 再趕一次。}
+10. Ne5
+Bd6 {Develop with tempo. | 攻馬出子。}
+11. d4
+exd3 {En passant opens lines for you. | 吃過路兵，替你打開線路。}
+12. Nxd3
+Qc7 {Aims at h2 and prepares to castle. | 瞄準 h2，準備入堡。}
+
+## 4
+id: ruy
+name.en: Ruy Lopez, Breyer
+name.zh: 西班牙：布雷耶變化
+plan.en: Your pieces are harmonious. Hold e5, then break with ...c5 or ...d5.
+plan.zh: 你的子力很協調。守住 e5，再用 ...c5 或 ...d5 突破。
+1. e4 e5 2. Nf3 Nc6
+3. Bb5 {Pressure on c6. | 對 c6 施壓。}
+a6 {Ask the bishop. | 質問象。}
+4. Ba4
+Nf6 {Attacks e4. | 攻擊 e4。}
+5. O-O
+Be7 {Solid, ready to castle. | 穩固，準備入堡。}
+6. Re1 {Now e5 is really threatened. | 現在真的威脅 e5。}
+b5 {Chase the bishop in time. | 及時趕象。}
+7. Bb3
+d6 {Protects e5 and opens the c8-bishop. | 保護 e5，並打開 c8 象。}
+8. c3
+O-O {King safe. | 王安全。}
+9. h3
+Nb8 {The Breyer: the knight goes to d7, where it supports e5 without blocking the c-pawn. | 布雷耶變化：馬改到 d7，支援 e5 又不擋 c 兵。}
+10. d4
+Nbd7 {As planned. | 按計畫。}
+11. Nbd2
+Bb7 {Pressure on e4. | 對 e4 施壓。}
+12. Bc2
+Re8 {Adds to the pressure on e4 and e5. | 加強 e 線的壓力。}
+
+## 5
+id: scotch
+name.en: Scotch 3.d4
+name.zh: 蘇格蘭 3.d4
+plan.en: Attack e5 with ...Bg7 and castle. White's pieces are as awkward as yours.
+plan.zh: 用 ...Bg7 攻擊 e5 並入堡。白方子力和你一樣彆扭。
+1. e4 e5 2. Nf3 Nc6
+3. d4
+exd4 {Take: the centre opens. | 吃掉，打開中心。}
+4. Nxd4
+Nf6 {Hit e4. | 攻擊 e4。}
+5. Nxc6
+bxc6 {Towards the centre. | 往中心吃回。}
+6. e5
+Qe7 {Pins the pawn. | 牽制兵。}
+7. Qe2
+Nd5 {Best square available. | 目前最好的位置。}
+8. c4
+Ba6 {Counter-pin along the diagonal. | 在斜線上反牽制。}
+9. b3
+g6 {The bishop will attack e5 from g7. | 象到 g7 攻擊 e5。}
+
+## 6
+id: vienna
+name.en: Vienna Gambit 2.Nc3 and 3.f4
+name.zh: 維也納棄兵 2.Nc3 與 3.f4
+plan.en: Open lines help both sides. Play ...Bf5 or ...Ne7, and use the weak e-file.
+plan.zh: 開放線路對雙方都有利。走 ...Bf5 或 ...Ne7，利用 e 線。
+1. e4 e5
+2. Nc3
+Nf6 {Develop and prepare ...d5. | 出子並準備 ...d5。}
+3. f4
+d5 {Strike back! 3...exf4? 4.e5 is bad for you. | 反擊！3...exf4? 4.e5 對你不好。}
+4. fxe5
+Nxe4 {A strong central knight. | 中心的強馬。}
+5. Nf3
+Be7 {Prepares to castle fast. | 準備快速入堡。}
+6. d4
+O-O {King safe. | 王安全。}
+7. Bd3
+f5 {Supports the knight. | 支援馬。}
+8. exf6
+Bxf6 {Open lines and active pieces. | 線路打開，子力活躍。}
+9. O-O
+Nc6 {Attacks d4. | 攻擊 d4。}
+
+## 7
+id: kings-gambit
+name.en: King's Gambit 2.f4
+name.zh: 王翼棄兵 2.f4
+plan.en: You returned the pawn for easy development. Use the bishop pair and play ...c5 or ...g5 to hold f4.
+plan.zh: 你還回一兵，換到輕鬆出子。發揮雙象，走 ...c5 或 ...g5 守住 f4。
+1. e4 e5
+2. f4 {Offers a pawn to open the f-file. | 棄兵以打開 f 線。}
+exf4 {Accept it. | 接受。}
+3. Nf3
+d5 {The modern way: open the centre at once. | 現代走法：立刻打開中心。}
+4. exd5
+Nf6 {Develop instead of recapturing with the queen. | 出子，而不是用后吃回。}
+5. Bc4
+Nxd5 {Regains the pawn and protects f4. | 拿回兵並保護 f4。}
+6. O-O
+Be7 {Ready to castle. | 準備入堡。}
+7. Bxd5
+Qxd5 {You get the bishop pair. | 你得到雙象。}
+8. Nc3
+Qd8 {Safe; the queen has done its work. | 安全，后已完成任務。}
+9. d4
+O-O {Comfortable: safe king, two bishops. | 舒服：王安全，又有雙象。}

@@ -1,0 +1,200 @@
+id: sicilian
+order: 21
+side: black
+level: 3
+eco: B20–B99
+name.en: Sicilian Najdorf
+name.zh: 西西里：納道爾夫
+intro.en: The fighter's choice against 1.e4. You trade a wing pawn for a centre pawn and play for a win. Includes answers to the anti-Sicilians you'll meet most.
+intro.zh: 對付 1.e4 的戰鬥型開局。用側翼兵換中心兵，目標是贏棋。也包含最常遇到的反西西里變化。
+match: e4 c5
+
+## 1
+id: alapin
+name.en: Anti-Sicilian: Alapin 2.c3
+name.zh: 反西西里：阿拉平 2.c3
+plan.en: Easy equality. Play ...e6, ...Be7 and castle; target the isolated d4-pawn.
+plan.zh: 輕鬆均勢。走 ...e6、...Be7、入堡，瞄準孤立的 d4 兵。
+1. e4
+c5 {Fights for d4 without mirroring White. | 不模仿白方，從側面爭奪 d4。}
+2. c3 {Wants d4 with a full centre. | 想推 d4 建立完整中心。}
+Nf6 {Hit e4 now that Nc3 is impossible. | 趁 Nc3 走不了，攻擊 e4。}
+3. e5
+Nd5 {A stable central square. | 穩定的中心位置。}
+4. d4
+cxd4 {Trade the wing pawn. | 換掉側翼兵。}
+5. Nf3
+Nc6 {Develop; don't grab c3, it helps White. | 出子；不要吃 c3，那會幫到白方。}
+6. cxd4
+d6 {Undermines e5. | 攻擊 e5 的根基。}
+7. Bc4
+Nb6 {Gains time on the bishop. | 攻象賺時間。}
+8. Bb5
+dxe5 {Clears the centre. | 清空中心。}
+9. Nxe5
+Bd7 {Breaks the pin. | 解除牽制。}
+10. Nxd7
+Qxd7 {Solid, with a target on d4. | 穩固，而且有 d4 可以攻擊。}
+
+## 2
+id: morra
+name.en: Anti-Sicilian: Smith-Morra Gambit
+name.zh: 反西西里：史密斯-莫拉棄兵
+plan.en: You are a pawn up with a solid structure. Finish with ...Be7 and ...O-O, then trade pieces.
+plan.zh: 你多一兵而且結構穩固。走完 ...Be7、...O-O，再換子。
+1. e4 c5
+2. d4
+cxd4 {Accept: the pawn is good. | 接受，這個兵可以吃。}
+3. c3
+dxc3 {Take again and defend carefully. | 再吃，然後小心防守。}
+4. Nxc3
+Nc6 {Controls e5 and d4. | 控制 e5 和 d4。}
+5. Nf3
+d6 {Stops e5. | 阻止 e5。}
+6. Bc4
+a6 {Keeps pieces off b5. | 不讓白子到 b5。}
+7. O-O
+Nf6 {Develop quickly. | 快速出子。}
+8. Bf4
+Bg4 {Pin and trade: fewer attackers, less danger. | 牽制並準備換子：攻擊子越少越安全。}
+9. h3
+Bxf3 {Remove the knight that supports e5. | 換掉支援 e5 的馬。}
+10. Qxf3
+e6 {Blocks the c4-bishop. You keep the extra pawn. | 擋住 c4 象，保住多出來的兵。}
+
+## 3
+id: closed
+name.en: Anti-Sicilian: Closed 2.Nc3
+name.zh: 反西西里：封閉變化 2.Nc3
+plan.en: Expand on the queenside with ...Rb8 and ...b5–b4 while the d4-knight holds the centre.
+plan.zh: 用 ...Rb8、...b5–b4 在后翼擴張，d4 的馬穩住中心。
+1. e4 c5
+2. Nc3
+Nc6 {Controls d4. | 控制 d4。}
+3. g3
+g6 {Your bishop also wants the long diagonal. | 你的象也要佔長斜線。}
+4. Bg2
+Bg7 {Doubles up on d4. | 加強對 d4 的控制。}
+5. d3
+d6 {Solid and flexible. | 穩固又靈活。}
+6. f4 {White prepares a kingside attack. | 白方準備王翼進攻。}
+e6 {Keeps ...Nge7 and ...f5 possible to meet f5. | 保留 ...Nge7 和 ...f5，用來對付 f5。}
+7. Nf3
+Nge7 {Not f6: here it holds f5 and keeps the g7-bishop open. | 不放 f6：在這裡能守 f5，也不擋 g7 象。}
+8. O-O
+O-O {King safe. | 王安全。}
+9. Be3 {Prepares d4. | 準備 d4。}
+Nd4 {Jump in first. | 先跳進去佔住。}
+
+## 4
+id: bowdler
+name.en: Anti-Sicilian: 2.Bc4
+name.zh: 反西西里：2.Bc4
+plan.en: You have equal development and more space. Castle and enjoy the active bishops.
+plan.zh: 出子均等，空間不輸。入堡後發揮活躍的雙象。
+1. e4 c5
+2. Bc4 {Very common at club level, but harmless. | 業餘很常見，但沒有威脅。}
+e6 {Blunts the bishop and prepares ...d5. | 堵住象，並準備 ...d5。}
+3. Nf3
+d5 {Gain time on the bishop. | 攻象賺時間。}
+4. exd5
+exd5 {Space and open lines for your bishops. | 有空間，雙象線路也打開。}
+5. Bb5+
+Nc6 {Block by developing. | 用出子來擋將。}
+6. O-O
+Bd6 {Active, aiming at h2. | 活躍，瞄準 h2。}
+7. d4
+Nge7 {Protects c6 and prepares to castle. | 保護 c6，準備入堡。}
+
+## 5
+id: be2
+name.en: Najdorf: Classical 6.Be2
+name.zh: 納道爾夫：古典 6.Be2
+plan.en: White's pawn on d5 gives you kingside play: ...Ne8, ...f5, and the majority there.
+plan.zh: 白方兵到 d5 後，你在王翼有機會：...Ne8、...f5，利用多數兵。
+1. e4 c5 2. Nf3
+d6 {Controls e5, prepares ...Nf6. | 控制 e5，準備 ...Nf6。}
+3. d4
+cxd4 {Your c-pawn for the d-pawn: the Sicilian bargain. | 用 c 兵換 d 兵，這就是西西里的交易。}
+4. Nxd4
+Nf6 {Attacks e4 and forces Nc3, blocking White's c-pawn. | 攻擊 e4，逼白方走 Nc3 擋住自己的 c 兵。}
+5. Nc3
+a6 {The Najdorf move: b5 is covered and ...b5 becomes possible. | 納道爾夫的招牌：控制 b5，也準備 ...b5。}
+6. Be2 {Calm development. | 穩健出子。}
+e5 {Takes the centre and chases the knight. | 佔中心並趕馬。}
+7. Nb3
+Be7 {Prepares to castle. | 準備入堡。}
+8. O-O
+O-O {Safety first. | 先求安全。}
+9. Be3
+Be6 {Controls d5, the key square. | 控制關鍵的 d5 格。}
+10. Nd5
+Nbd7 {Don't rush to take; finish development. | 不急著吃，先完成出子。}
+11. Qd3
+Bxd5 {Now take: after exd5 the hole on d5 is filled by a pawn. | 現在吃：exd5 之後，d5 的弱格被白兵自己填住了。}
+
+## 6
+id: english-attack
+name.en: Najdorf: English Attack 6.Be3
+name.zh: 納道爾夫：英式攻擊 6.Be3
+plan.en: A race! Open lines with ...a5–a4 against the king on c1. Every tempo counts.
+plan.zh: 比速度！用 ...a5–a4 打開線路攻擊 c1 的王，每一步都很重要。
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6
+6. Be3 {Plans f3, Qd2, O-O-O and g4. | 計畫 f3、Qd2、O-O-O、g4。}
+e5 {Same reaction: take space in the centre. | 同樣的反應：佔中心空間。}
+7. Nb3
+Be6 {Controls d5 and c4. | 控制 d5 和 c4。}
+8. f3
+Be7 {Develop. | 出子。}
+9. Qd2
+O-O {Castle into it; your attack is just as fast. | 照樣入堡，你的進攻一樣快。}
+10. O-O-O
+Nbd7 {Supports ...b5 and ...Nb6. | 支援 ...b5 和 ...Nb6。}
+11. g4
+b5 {Start the race. | 開始比速度。}
+12. g5
+b4 {Hit the knight before moving yours. | 先攻馬，再走自己的馬。}
+13. Ne2
+Ne8 {Regroup; next ...a5 and ...a4. | 重新部署，接著 ...a5、...a4。}
+
+## 7
+id: bc4
+name.en: Najdorf: 6.Bc4
+name.zh: 納道爾夫：6.Bc4
+plan.en: ...Bb7, ...Nd7 and ...Nc5 follow. The bishop on b3 is blocked by e6.
+plan.zh: 接著 ...Bb7、...Nd7、...Nc5。b3 的象被 e6 擋住。
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6
+6. Bc4 {Aims at f7. | 瞄準 f7。}
+e6 {This time the small step: shut the bishop out. | 這次只推一格，把象擋在外面。}
+7. Bb3
+b5 {Gains space and frees b7. | 搶空間並空出 b7。}
+8. O-O
+Be7 {King safety before pawn grabbing. | 先顧王，不急著吃兵。}
+9. Qf3
+Qc7 {Defends against e5 tricks and eyes the c-file. | 防止 e5 的戰術，並佔 c 線。}
+10. Qg3
+O-O {g7 is safe enough. | g7 夠安全。}
+11. Bh6 {Threatens mate on g7. | 威脅 g7 將死。}
+Ne8 {Calmly protects g7. | 冷靜保護 g7。}
+
+## 8
+id: bg5
+name.en: Najdorf: Main line 6.Bg5
+name.zh: 納道爾夫：主線 6.Bg5
+plan.en: The sharpest line. Go for ...Nc5 and ...b4, and keep your king in the centre until you know where it belongs.
+plan.zh: 最尖銳的變化。目標 ...Nc5 和 ...b4，王先留在中心，看清楚再決定去哪。
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6
+6. Bg5 {Pressure on f6. | 對 f6 施壓。}
+e6 {Prevents doubled pawns: the queen can recapture. | 避免疊兵，后可以吃回。}
+7. f4 {Threatens e5. | 威脅 e5。}
+Be7 {Breaks the pin. | 解除牽制。}
+8. Qf3
+Qc7 {Controls e5 and the c-file. | 控制 e5 和 c 線。}
+9. O-O-O
+Nbd7 {Everything guards against e5. | 所有子力都防著 e5。}
+10. g4
+b5 {Counter-attack on your side. | 在你的一側反擊。}
+11. Bxf6
+Nxf6 {Recapture and keep the structure. | 吃回並保持結構。}
+12. g5
+Nd7 {Heads for c5, a superb square. | 目標 c5，絕佳的位置。}

@@ -1,0 +1,153 @@
+id: caro-kann
+order: 20
+side: black
+level: 1
+eco: B10–B19
+name.en: Caro-Kann Defence
+name.zh: 卡羅-卡恩防禦
+intro.en: Solid like the French, but your light-squared bishop gets out. Easy plans, healthy pawns, and hard to crush.
+intro.zh: 和法蘭西一樣穩固，但白格象能先出來。計畫簡單、兵形健康，很難被擊垮。
+match: e4 c6
+
+## 1
+id: classical
+name.en: Classical 4...Bf5
+name.zh: 古典變化 4...Bf5
+plan.en: Castle (either side), then break with ...c5. Your position has no weaknesses, so be patient.
+plan.zh: 入堡（兩側皆可），再用 ...c5 突破。你的局面沒有弱點，耐心就好。
+1. e4
+c6 {Prepares ...d5 with pawn support. | 準備有兵支援的 ...d5。}
+2. d4 {White takes the full centre. | 白方佔據完整中心。}
+d5 {Challenge it immediately. | 立刻挑戰。}
+3. Nc3 {Protects e4. | 保護 e4。}
+dxe4 {Release the tension at the right moment. | 在恰當時機化解緊張。}
+4. Nxe4
+Bf5 {The dream move: bishop out, with an attack on the knight. | 夢想的一步：出象同時攻馬。}
+5. Ng3 {Hits the bishop. | 反攻象。}
+Bg6 {Stay on the useful diagonal. | 留在好斜線上。}
+6. h4 {Threatens h5, trapping the bishop. | 威脅 h5 困死象。}
+h6 {Makes an escape square on h7. | 替象準備 h7 逃生格。}
+7. Nf3
+Nd7 {Stops Ne5 and develops. | 阻止 Ne5 並出子。}
+8. h5
+Bh7 {Safe. The h5-pawn may become weak later. | 安全。h5 兵日後可能成為弱點。}
+9. Bd3 {White trades your good bishop. | 白方換掉你的好象。}
+Bxd3 {Trade: fewer attackers, easier life. | 換掉：攻擊子變少，更輕鬆。}
+10. Qxd3
+e6 {Only now, with the bishop already outside. | 象已經在外面了，現在才走這步。}
+11. Bd2 {Prepares long castling. | 準備長易位。}
+Ngf6 {Finish developing. | 完成出子。}
+12. O-O-O
+Be7 {Ready to castle. ...c5 comes next. | 準備入堡，接著推 ...c5。}
+
+## 2
+id: advance
+name.en: Advance 3.e5 Bf5
+name.zh: 推進變化 3.e5 Bf5
+plan.en: Attack the white centre: ...Bg6 or ...bxc6 structures, ...Ng6 or ...Nf5, and pressure on e5 and d4.
+plan.zh: 攻擊白方中心：用 ...Ng6 或 ...Nf5 對 e5、d4 施壓。
+1. e4 c6 2. d4 d5
+3. e5 {Grabs space. | 搶空間。}
+Bf5 {Bishop first, then ...e6. That's the point of the Caro-Kann. | 先出象再 ...e6，這就是卡羅-卡恩的精髓。}
+4. Nf3
+e6 {Solid chain with the bishop on the good side. | 穩固兵鏈，象在外側。}
+5. Be2
+c5 {The key break. It costs a tempo, but the centre must be hit. | 關鍵突破。雖然多花一步，但中心必須攻擊。}
+6. Be3
+cxd4 {Opens the position a little. | 稍微打開局面。}
+7. Nxd4
+Ne7 {Supports f5 and prepares ...Nbc6. | 支援 f5，準備 ...Nbc6。}
+8. O-O
+Nbc6 {Pressure on d4 and e5. | 對 d4 和 e5 施壓。}
+9. Bb5 {Pins the knight. | 牽制馬。}
+a6 {Ask at once; ...bxc6 will strengthen your centre. | 馬上質問，之後 ...bxc6 反而加強你的中心。}
+
+## 3
+id: exchange
+name.en: Exchange 4.Bd3
+name.zh: 兌換變化 4.Bd3
+plan.en: Play the minority attack: ...Rab8, ...b5–b4 to create a weak pawn on c3. Trade dark-squared bishops.
+plan.zh: 發動少數兵攻擊：...Rab8、...b5–b4，在 c3 製造弱兵。並換掉黑格象。
+1. e4 c6 2. d4 d5
+3. exd5
+cxd5 {A central pawn for a wing pawn. | 用側翼兵吃回，保住中心兵。}
+4. Bd3 {Stops ...Bf5. | 阻止 ...Bf5。}
+Nc6 {Attacks d4. | 攻擊 d4。}
+5. c3
+Nf6 {Natural; ready for ...Bg4. | 自然出子，準備 ...Bg4。}
+6. Bf4
+Bg4 {The bishop gets out before ...e6. | 在 ...e6 前先出象。}
+7. Qb3 {Attacks b7. | 攻擊 b7。}
+Qd7 {Protects b7 and supports the bishop. | 保護 b7 並支援象。}
+8. Nd2
+e6 {Now everything is solid. | 現在一切穩固。}
+9. Ngf3
+Bxf3 {Give the bishop for the knight that controls e5. | 用象換掉控制 e5 的馬。}
+10. Nxf3
+Bd6 {Offers the trade of dark-squared bishops you want. | 提出你想要的黑格象兌換。}
+
+## 4
+id: panov
+name.en: Panov Attack 4.c4
+name.zh: 帕諾夫攻擊 4.c4
+plan.en: White has an isolated d4-pawn. Block it on d5, trade pieces, and play ...Bf6 and ...b6–Bb7.
+plan.zh: 白方有孤立的 d4 兵。守住 d5 封鎖它，多換子，再走 ...Bf6 和 ...b6–Bb7。
+1. e4 c6 2. d4 d5 3. exd5 cxd5
+4. c4 {Aggressive: White wants open play. | 激進：白方想要開放局面。}
+Nf6 {Protects d5 by developing. | 出子保護 d5。}
+5. Nc3
+e6 {Solid: d5 is protected again. | 穩固，再次保護 d5。}
+6. Nf3
+Bb4 {Pins the knight and prepares to castle. | 牽制馬，準備入堡。}
+7. cxd5
+Nxd5 {A piece on d5 blocks the isolated pawn. | 用子佔住 d5，封鎖孤兵。}
+8. Bd2 {Breaks the pin. | 解除牽制。}
+Nc6 {Attacks d4. | 攻擊 d4。}
+9. Bd3
+O-O {King safe. | 王安全。}
+10. O-O
+Be7 {Regroups: next ...Bf6 against d4. | 重新部署：下一步 ...Bf6 對付 d4。}
+
+## 5
+id: two-knights
+name.en: Two Knights 2.Nc3 d5 3.Nf3
+name.zh: 雙馬變化 2.Nc3 d5 3.Nf3
+plan.en: White has two bishops; you have no weaknesses. Play ...Nf6, ...Be7, castle, and break with ...c5.
+plan.zh: 白方有雙象，你沒有弱點。走 ...Nf6、...Be7、入堡，再 ...c5 突破。
+1. e4 c6
+2. Nc3
+d5 {Same plan as always. | 一樣的計畫。}
+3. Nf3
+Bg4 {Pin! With the knight on f3, ...Bf5 is less accurate here. | 牽制！馬在 f3 時，...Bf5 比較不精確。}
+4. h3
+Bxf3 {Simple: trade and keep a solid structure. | 簡單：換掉，保持穩固結構。}
+5. Qxf3
+e6 {Pawns on light squares, because that bishop is gone. | 白格象已換掉，所以把兵放在白格上。}
+6. d4
+Nf6 {Attacks e4. | 攻擊 e4。}
+7. Bd3
+dxe4 {Open the position only when you're ready. | 準備好了才打開局面。}
+8. Nxe4
+Nxe4 {Trade to ease your game. | 換子減輕壓力。}
+9. Qxe4
+Nd7 {Next ...Nf6 gains time on the queen. | 下一步 ...Nf6 攻后賺一步。}
+
+## 6
+id: fantasy
+name.en: Fantasy 3.f3
+name.zh: 幻想變化 3.f3
+plan.en: Castle and put pressure on e4 and d4. White's king is a bit airy because the f-pawn has gone.
+plan.zh: 入堡後對 e4、d4 施壓。白方少了 f 兵，王稍微不安全。
+1. e4 c6 2. d4 d5
+3. f3 {Keeps a big centre, but weakens the king. | 保持大中心，但削弱了王。}
+dxe4 {Open lines against the weakened king. | 對著變弱的王打開線路。}
+4. fxe4
+e5 {Hit the centre right away. 5.dxe5? Qh4+ is great for you. | 立刻打擊中心。5.dxe5? Qh4+ 對你非常有利。}
+5. Nf3
+Bg4 {Pins the defender of d4 and e5. | 牽制保護 d4、控制 e5 的馬。}
+6. Bc4 {Threatens Bxf7+ ideas. | 有 Bxf7+ 的想法。}
+Nd7 {Protects e5 and prepares ...Ngf6. | 保護 e5，準備 ...Ngf6。}
+7. c3
+Bd6 {First cover e5, then develop. 7...Ngf6? allows 8.Qb3. | 先守住 e5 再出子。7...Ngf6? 會遇到 8.Qb3。}
+8. O-O
+Ngf6 {Attacks e4 and prepares to castle. | 攻擊 e4，準備入堡。}

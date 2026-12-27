@@ -1,0 +1,150 @@
+id: qgd
+order: 26
+side: black
+level: 2
+eco: D30–D69
+name.en: Queen's Gambit Declined
+name.zh: 后翼棄兵拒絕
+intro.en: The most trusted answer to 1.d4. Hold d5, castle quickly, then free yourself with trades or ...c5.
+intro.zh: 對付 1.d4 最可靠的答案。守住 d5、快速入堡，再用換子或 ...c5 解放局面。
+match: d4 d5
+
+## 1
+id: lasker
+name.en: Lasker Defence
+name.zh: 拉斯克防禦
+plan.en: Two pairs of minor pieces are gone and your position is easy. Finish with ...b6 and ...Bb7, and press c4 and d4.
+plan.zh: 已換掉兩對輕子，局面輕鬆。用 ...b6、...Bb7 完成出子，再壓迫 c4 和 d4。
+1. d4
+d5 {Take your share of the centre. | 拿下你的中心。}
+2. c4
+e6 {Holds d5 solidly. | 穩固守住 d5。}
+3. Nc3
+Nf6 {Second protector of d5. | 第二個保護 d5 的子。}
+4. Bg5
+Be7 {Breaks the pin. | 解除牽制。}
+5. e3
+O-O {King safe early. | 早早入堡。}
+6. Nf3
+h6 {Ask the bishop. | 質問象。}
+7. Bh4
+Ne4 {Lasker's idea: trade pieces to free the cramped side. | 拉斯克的主意：空間小就多換子。}
+8. Bxe7
+Qxe7 {One pair gone. | 換掉一對。}
+9. cxd5
+Nxc3 {Trade first, then recapture on d5. | 先換馬，再吃回 d5。}
+10. bxc3
+exd5 {Your c8-bishop is open. | c8 象打開了。}
+11. Qb3
+Rd8 {Protects d5. | 保護 d5。}
+12. c4
+dxc4 {Clears the centre. | 清空中心。}
+13. Bxc4
+Nc6 {Develop and look at a5. | 出子，並可跳 a5。}
+
+## 2
+id: elephant
+name.en: Elephant Trap
+name.zh: 大象陷阱
+plan.en: You are a full piece up. Bring the king to safety and trade everything.
+plan.zh: 你多一個子。把王安置好，然後不斷換子。
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5
+Nbd7 {Looks as if it loses a pawn. It doesn't. | 看似丟兵，其實不會。}
+5. cxd5
+exd5 {Recapture. | 吃回。}
+6. Nxd5 {White thinks f6 is pinned. | 白方以為 f6 被牽制了。}
+Nxd5 {Take anyway! Let White have the queen. | 照吃！讓白方吃后。}
+7. Bxd8
+Bb4+ {The point: White's only legal move is to give the queen back. | 重點：白方唯一能走的就是把后還你。}
+8. Qd2
+Bxd2+ {Take it. | 吃掉。}
+9. Kxd2
+Kxd8 {A knight up for a pawn. | 用一個兵換到一個馬。}
+
+## 3
+id: exchange
+name.en: Exchange 4.cxd5
+name.zh: 兌換變化 4.cxd5
+plan.en: White will play b4–b5. You get kingside chances with ...Ne4, ...Bf5 trades and a rook lift.
+plan.zh: 白方會推 b4–b5。你用 ...Ne4、換掉白格象和車的調動，在王翼找機會。
+1. d4 d5 2. c4 e6 3. Nc3 Nf6
+4. cxd5
+exd5 {Opens the c8-bishop. | 打開 c8 象。}
+5. Bg5
+c6 {Supports d5. | 支援 d5。}
+6. e3
+Be7 {Breaks the pin. | 解除牽制。}
+7. Bd3
+Nbd7 {Protects f6. | 保護 f6。}
+8. Qc2
+O-O {King safe. | 王安全。}
+9. Nf3
+Re8 {Takes the half-open file. | 佔半開放線。}
+10. O-O
+Nf8 {Covers h7 and frees the c8-bishop. | 守 h7，並讓 c8 象出動。}
+11. Rab1 {Prepares b4. | 準備 b4。}
+a5 {Slows it down. | 拖慢白方。}
+
+## 4
+id: bf4
+name.en: 5.Bf4 system
+name.zh: 5.Bf4 體系
+plan.en: You have active pieces. Use the pin on c3, ...Be7, ...Rd8, and trade on d5 or c4 at a good moment.
+plan.zh: 你的子力活躍。利用對 c3 的壓力、...Be7、...Rd8，並在適當時機於 d5 或 c4 兌換。
+1. d4 d5 2. c4 e6 3. Nc3 Nf6
+4. Nf3
+Be7 {Same set-up. | 同樣的陣型。}
+5. Bf4
+O-O {Castle. | 入堡。}
+6. e3
+c5 {The freeing break. | 解放局面的突破。}
+7. dxc5
+Bxc5 {Active bishop. | 活躍的象。}
+8. Qc2
+Nc6 {Develop. | 出子。}
+9. a3
+Qa5 {Annoys c3 and the white king. | 騷擾 c3 和白王。}
+
+## 5
+id: catalan
+name.en: Catalan 4.g3
+name.zh: 卡塔蘭 4.g3
+plan.en: The bishop on c6 neutralises g2. Continue ...Nbd7, ...a5 and ...Be4 or ...c5.
+plan.zh: c6 的象化解 g2 的壓力。接著 ...Nbd7、...a5、...Be4 或 ...c5。
+1. d4 d5 2. c4 e6
+3. Nf3
+Nf6 {Develop. | 出子。}
+4. g3 {The bishop will press from g2. | 象會從 g2 施壓。}
+Be7 {Castle soon. | 盡快入堡。}
+5. Bg2
+O-O {King safe. | 王安全。}
+6. O-O
+dxc4 {Take now, making White spend time to regain it. | 現在吃，讓白方花時間拿回來。}
+7. Qc2
+a6 {Threatens ...b5. | 威脅 ...b5。}
+8. a4
+Bd7 {Heads for c6. | 目標 c6。}
+9. Qxc4
+Bc6 {Oppose the Catalan bishop. | 對抗卡塔蘭象。}
+
+## 6
+id: london
+name.en: Against the London 2.Bf4
+name.zh: 對付倫敦系統 2.Bf4
+plan.en: It's like an Exchange Caro-Kann with colours reversed. Castle, use the c-file, play ...b5–b4.
+plan.zh: 類似顏色對調的卡羅-卡恩兌換變化。入堡、利用 c 線、推 ...b5–b4。
+1. d4 d5
+2. Bf4
+Nf6 {Develop. | 出子。}
+3. e3
+c5 {Hit d4 before White is settled. | 趁白方還沒站穩，先打 d4。}
+4. c3
+Nc6 {Pressure on d4. | 對 d4 施壓。}
+5. Nd2
+cxd4 {Fix the structure before White has Nf3. | 在 Nf3 之前先固定結構。}
+6. exd4
+Bf5 {Your bishop gets out too. | 你的象也出來了。}
+7. Ngf3
+e6 {Solid. | 穩固。}
+8. Qb3
+Bd6 {Offers a trade. 9.Qxb7 Bxf4 10.Qxc6+ Kf8 costs a pawn but gives active play. | 提議換象。9.Qxb7 Bxf4 10.Qxc6+ Kf8 雖少一兵，但子力活躍。}

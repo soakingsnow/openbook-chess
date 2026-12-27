@@ -1,0 +1,66 @@
+id: caro-advance
+order: 9
+side: white
+level: 2
+eco: B12
+name.en: Caro-Kann, Advance (as White)
+name.zh: 卡羅-卡恩：推進變化（白方）
+intro.en: Grab space with 3.e5 and develop quietly with Nf3 and Be2 (the Short system). Safe king, more room, few forced lines.
+intro.zh: 用 3.e5 搶空間，再以 Nf3、Be2 安靜出子（Short 體系）。王安全、空間大、強制變化少。
+match: e4 c6
+
+## 1
+id: short
+name.en: Short system, 5...c5
+name.zh: Short 體系：5...c5
+plan.en: Castle and use c4 or f4 to open the position while Black is still finishing development.
+plan.zh: 入堡後用 c4 或 f4 打開局面，趁黑方還沒完成出子。
+1. e4 {Centre. | 佔中心。}
+c6 {The Caro-Kann: prepares ...d5 without blocking the bishop. | 卡羅-卡恩：準備 ...d5，又不擋住象。}
+2. d4 {Full centre. | 完整中心。}
+d5
+3. e5 {Space, and f6 is taken away from the knight. | 搶空間，也讓黑馬去不了 f6。}
+Bf5 {The bishop comes out, unlike in the French. | 象先出來，這是和法蘭西不同的地方。}
+4. Nf3 {Simple development. | 簡單出子。}
+e6
+5. Be2 {Modest, but it gets you castled quickly. | 看似平淡，卻能快速入堡。}
+c5 {Attacks d4. | 攻擊 d4。}
+6. Be3 {Defends d4 and invites the exchange. | 保護 d4，歡迎兌換。}
+cxd4
+7. Nxd4 {Now the knight also attacks f5. | 馬現在也攻擊 f5 象。}
+Ne7
+8. Nd2 {Heads to f3 to back up the centre. | 準備到 f3 支援中心。}
+Nbc6
+9. N2f3 {Strong central knights. White is comfortable. | 中心雙馬很強，白方舒服。}
+
+## 2
+id: nd7
+name.en: Short system, 5...Nd7
+name.zh: Short 體系：5...Nd7
+plan.en: Stop ...c5 with Nb3 and Be3, then play Ne1 and f4 to use your kingside space.
+plan.zh: 用 Nb3、Be3 阻止 ...c5，再走 Ne1、f4 利用王翼空間。
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2
+Nd7 {Solid: ...c5 comes later. | 穩健：...c5 之後再推。}
+6. O-O {Finish the king first. | 先安頓好王。}
+Ne7
+7. Nbd2 {The knight goes to b3. | 馬的目標是 b3。}
+h6 {Saves the bishop from Nh4. | 避免 Nh4 換掉象。}
+8. Nb3 {Controls c5, the break Black needs. | 控制 c5，也就是黑方需要的突破點。}
+
+## 3
+id: c5
+name.en: 3...c5 4.dxc5
+name.zh: 3...c5 4.dxc5
+plan.en: You are a pawn up. Hold it with b4, develop with Nf3 and Bd3, and answer ...a5 with Bb5.
+plan.zh: 你多一兵。用 b4 守住，Nf3、Bd3 出子，遇到 ...a5 用 Bb5 應對。
+1. e4 c6 2. d4 d5 3. e5
+c5 {Hits the centre at once, at the cost of a tempo. | 立刻攻擊中心，但多花了一步。}
+4. dxc5 {Take it: Black has spent two moves on this pawn. | 吃掉：黑方在這個兵上花了兩步。}
+e6
+5. Be3 {Protects the extra pawn. | 保護多出來的兵。}
+Nh6
+6. c3 {Prepares b4 and gives the d4-square support. | 準備 b4，並支援 d4 格。}
+Nf5
+7. Bd4 {A great central square that keeps c5 safe. | 絕佳的中心位置，也守住 c5。}
+Nd7
+8. b4 {The pawn is held. Black must prove compensation. | 兵守住了，黑方必須證明自己有補償。}

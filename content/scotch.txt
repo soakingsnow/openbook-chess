@@ -1,0 +1,92 @@
+id: scotch
+order: 5
+side: white
+level: 2
+eco: C44–C45
+name.en: Scotch Game
+name.zh: 蘇格蘭開局
+intro.en: Open the centre on move three. You get active pieces and avoid most of Black's prepared lines in the Italian and Ruy Lopez.
+intro.zh: 第三步就打開中心。子力活躍，又能避開黑方在義大利和西班牙開局的大部分準備。
+match: e4 e5 Nf3 Nc6 d4
+
+## 1
+id: classical
+name.en: Classical 4...Bc5
+name.zh: 古典變化 4...Bc5
+plan.en: Your centre is firm and the queen on g6 can become a target. Play Nd2, Kh1 and f4.
+plan.zh: 你的中心穩固，g6 的黑后可能成為目標。接著走 Nd2、Kh1、f4。
+1. e4 {Centre first. | 先佔中心。}
+e5
+2. Nf3 {Attacks e5. | 攻擊 e5。}
+Nc6
+3. d4 {Opens the game immediately. | 立刻打開局面。}
+exd4
+4. Nxd4 {A strong central knight. | 中心的強馬。}
+Bc5 {Attacks the knight. | 攻擊這匹馬。}
+5. Be3 {Defends and develops. There is a hidden threat: Nxc6. | 保護並出子，還暗藏 Nxc6 的威脅。}
+Qf6
+6. c3 {Makes d4 rock solid. | 讓 d4 穩如磐石。}
+Nge7
+7. Bc4 {Active square, looking at f7. | 活躍的位置，瞄準 f7。}
+Ne5
+8. Be2 {The knight has moved twice; you lose nothing by stepping back. | 黑馬走了兩次，你退一步並不吃虧。}
+Qg6 {Hits e4 and g2. | 攻擊 e4 和 g2。}
+9. O-O {Leaves e4 as bait; development counts more. | e4 當誘餌，出子更重要。}
+d6
+10. f3 {Now e4 is solid, and Black's queen has nothing to do. | 現在 e4 穩了，黑后無事可做。}
+
+## 2
+id: mieses
+name.en: Mieses Variation 4...Nf6
+name.zh: 米瑟斯變化 4...Nf6
+plan.en: Support e5 and develop with Ba3 or Bb2, Nd2 and g3. Both sides have odd-looking pieces; space is on your side.
+plan.zh: 支援 e5，用 Ba3 或 Bb2、Nd2、g3 出子。雙方子力位置都怪，但空間優勢在你。
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4
+Nf6 {Counter-attacks e4. | 反擊 e4。}
+5. Nxc6 {Trade so that e5 comes with tempo. | 先換掉，讓 e5 能攻馬。}
+bxc6
+6. e5 {Kicks the knight. | 趕馬。}
+Qe7 {Pins the pawn. | 牽制 e5 兵。}
+7. Qe2 {Unpins and protects it. | 解除牽制並保護兵。}
+Nd5
+8. c4 {Chases the knight again. | 再次趕馬。}
+Ba6 {Pins c4. | 牽制 c4。}
+9. b3 {Supports c4 and prepares a home for the bishop. | 支援 c4，也替象準備位置。}
+g6 {Plans ...Bg7 to attack e5. | 打算 ...Bg7 攻擊 e5。}
+10. f4 {Fixes e5 as a strong point. | 把 e5 鞏固成強點。}
+
+## 3
+id: steinitz
+name.en: Steinitz 4...Qh4
+name.zh: 斯坦尼茲變化 4...Qh4
+plan.en: Black won a pawn but lost the right to castle. Use the open lines: Re1, c4, Bb2 or Ba3.
+plan.zh: 黑方得了一兵，卻失去入堡權利。利用開放線路：Re1、c4、Bb2 或 Ba3。
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4
+Qh4 {Greedy: attacks e4 with the queen. | 貪心的走法：用后攻擊 e4。}
+5. Nc3 {Protects by developing. | 出子保護。}
+Bb4
+6. Be2 {Gives up e4 for a big lead in development. | 放棄 e4，換取大幅領先的出子。}
+Qxe4
+7. Nb5 {Threatens the fork on c7. | 威脅在 c7 捉雙。}
+Bxc3+
+8. bxc3 {Opens lines for the bishop and rook. | 替象和車打開線路。}
+Kd8 {The usual way to defend c7, but castling is gone. | 最常見的守 c7 走法，但從此不能入堡。}
+9. O-O {Next Re1 hits the queen. You have a lasting attack for a pawn. | 下一步 Re1 攻后。你用一個兵換到持久的攻勢。}
+
+## 4
+id: exchange
+name.en: Knight trade 4...Nxd4
+name.zh: 換馬變化 4...Nxd4
+plan.en: You have more space and opposite-side castling. Push f3, g4, h4 and attack.
+plan.zh: 你空間較大，而且雙方異側入堡。推 f3、g4、h4 進攻。
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4
+Nxd4 {A common club reply that helps you. | 業餘常見的應法，其實幫了你。}
+5. Qxd4 {A strong central queen that no knight can chase. | 后佔據中心，而且沒有馬能趕它。}
+d6
+6. Nc3 {Develop and watch d5. | 出子並控制 d5。}
+Nf6
+7. Bf4 {Prepares long castling. | 準備長易位。}
+Be7
+8. O-O-O {The rook lands on the d-file at once. | 車直接來到 d 線。}
+O-O
+9. f3 {Supports e4 and prepares the pawn storm with g4. | 支援 e4，準備用 g4 發動兵的風暴。}

@@ -1,0 +1,124 @@
+id: queens-gambit
+order: 3
+side: white
+level: 2
+eco: D06–D69
+name.en: Queen's Gambit
+name.zh: 后翼棄兵
+intro.en: Offer the c-pawn to gain the centre. It isn't really a gambit, because Black can't keep the pawn. Classical, sound, and good for life.
+intro.zh: 用 c 兵換取中心。其實不算真的棄兵，因為黑方守不住那個兵。古典、正確，可以下一輩子。
+match: d4 d5 c4; d4 d5 Nf3 Nf6 c4; d4 Nf6 c4 e6 Nc3 d5
+
+## 1
+id: exchange
+name.en: Declined: Exchange with Nge2 and f3
+name.zh: 拒絕變化：兌換體系 Nge2 加 f3
+plan.en: Prepare e3–e4 with f3, rooks to e1 and d1. When the centre moves forward, Black's pieces are pushed back.
+plan.zh: 用 f3 準備 e3–e4，車放 e1 和 d1。中心一往前推，黑方子力就會被逼退。
+1. d4 {Space in the centre, protected by the queen from the start. | 佔據中心，而且一開始就有后保護。}
+d5
+2. c4 {Attacks d5 from the side. If Black takes, you get the centre. | 從側面攻擊 d5。黑方若吃，中心就歸你。}
+e6 {The Queen's Gambit Declined: solid, but the c8-bishop is shut in. | 拒絕棄兵：很穩固，但 c8 象被關住。}
+3. Nc3 {Adds pressure to d5. | 增加對 d5 的壓力。}
+Nf6
+4. cxd5 {Fixes the pawn structure, so your plan becomes clear. | 固定兵形，讓後面的計畫變得明確。}
+exd5
+5. Bg5 {Pins the knight that defends d5. | 牽制保護 d5 的馬。}
+c6
+6. e3 {Opens the f1-bishop. | 打開 f1 象。}
+Be7
+7. Bd3 {The best diagonal; it also stops ...Bf5. | 最好的斜線，同時防止 ...Bf5。}
+O-O
+8. Qc2 {Lines up with the bishop against h7. | 與象同線，對準 h7。}
+Nbd7
+9. Nge2 {Here, not f3, so that the f-pawn can move. | 放 e2 而不是 f3，讓 f 兵能推。}
+Re8
+10. O-O {King safe; the centre plan can start. | 王安全了，可以開始中心計畫。}
+Nf8 {Guards h7. | 保護 h7。}
+11. f3 {Prepares e4, the main break of the whole system. | 準備推 e4，整個體系的核心突破。}
+
+## 2
+id: accepted
+name.en: Accepted 2...dxc4
+name.zh: 接受棄兵 2...dxc4
+plan.en: You have the isolated d-pawn and active pieces. Aim for the d4–d5 push, Bg5, and a knight on e5.
+plan.zh: 你有孤立的 d 兵和活躍的子力。目標是推 d4–d5、Bg5，以及馬跳 e5。
+1. d4 d5 2. c4
+dxc4 {Takes the pawn, but gives up the centre. | 吃兵，但放棄了中心。}
+3. e3 {Attacks c4 with the bishop and wins the pawn back soon. | 用象攻擊 c4，很快就能把兵拿回來。}
+Nf6
+4. Bxc4 {Pawn regained with development. | 吃回兵，同時出子。}
+e6
+5. Nf3 {Simple development. | 簡單出子。}
+c5 {Black must challenge d4. | 黑方必須挑戰 d4。}
+6. O-O {King safe, rook ready for d1. | 王安全，車準備到 d1。}
+a6 {Wants ...b5 with tempo. | 想推 ...b5 攻象。}
+7. a4 {Stops ...b5 for good. | 徹底阻止 ...b5。}
+Nc6
+8. Qe2 {Clears d1 for the rook. | 空出 d1 給車。}
+cxd4
+9. Rd1 {The rook supports the recapture on d4. | 車支援 d4，準備用兵吃回。}
+Be7
+10. exd4 {An isolated pawn, but the e-file and c1-bishop open up. | 雖是孤兵，但 e 線和 c1 象都打開了。}
+O-O
+11. Nc3 {All minor pieces are active. Watch for d4–d5. | 輕子都很活躍，隨時注意 d4–d5。}
+
+## 3
+id: greedy
+name.en: Punishing 3...b5?
+name.zh: 懲罰貪吃 3...b5?
+plan.en: The queen attacks the a8-rook along the long diagonal. Black must give up at least a minor piece.
+plan.zh: 后沿長斜線攻擊 a8 車，黑方至少要丟一個輕子。
+1. d4 d5 2. c4 dxc4 3. e3
+b5 {Trying to keep the pawn. This is what beginners do. | 想守住多吃的兵，初學者常這樣走。}
+4. a4 {Undermines the chain at once. | 馬上破壞兵鏈。}
+c6 {Looks solid, but it isn't. | 看似穩固，其實不然。}
+5. axb5 {Opens the a-file and the long diagonal. | 打開 a 線和長斜線。}
+cxb5
+6. Qf3 {Attacks a8, and nothing can block without losing a piece. | 攻擊 a8 車，黑方不丟子就擋不住。}
+
+## 4
+id: slav
+name.en: Slav, main line
+name.zh: 斯拉夫主線
+plan.en: You own the centre with e4–d4. Keep it supported, use the extra space, and look for e5 or d5 at the right moment.
+plan.zh: 你擁有 e4–d4 中心。保持支援、利用空間優勢，等待 e5 或 d5 的時機。
+1. d4 d5 2. c4
+c6 {The Slav: supports d5 without blocking the c8-bishop. | 斯拉夫防禦：支援 d5，又不擋住 c8 象。}
+3. Nf3 {Flexible and safe. | 靈活又安全。}
+Nf6
+4. Nc3 {Pressure on d5 again. | 再次對 d5 施壓。}
+dxc4 {Now Black really threatens ...b5. | 現在黑方真的想用 ...b5 守兵。}
+5. a4 {Prevents ...b5, at the price of the b4-square. | 防止 ...b5，代價是 b4 格變弱。}
+Bf5 {The bishop gets out before ...e6. | 在 ...e6 之前先把象放出來。}
+6. e3 {Goes after the c4-pawn. | 準備吃回 c4 兵。}
+e6
+7. Bxc4 {Material is level. | 子力恢復均等。}
+Bb4 {Uses the hole on b4. | 利用 b4 的弱格。}
+8. O-O {Castle before fighting for e4. | 先入堡，再爭奪 e4。}
+O-O
+9. Qe2 {Supports e3–e4. | 支援 e3–e4。}
+Nbd7
+10. e4 {The big centre, won with tempo on the bishop. | 建立大中心，還順便攻象。}
+Bg6
+11. Bd3 {Protects e4 firmly. | 牢牢保護 e4。}
+
+## 5
+id: albin
+name.en: Albin Counter-Gambit 2...e5
+name.zh: 阿爾賓反棄兵 2...e5
+plan.en: The fianchetto bishop and queen both aim at b7 and the castled king. Push b4 or a4 and attack; you are also a pawn up.
+plan.zh: g2 象和后都瞄準 b7 與長易位的黑王。推 b4 或 a4 展開攻擊，而且你還多一兵。
+1. d4 d5 2. c4
+e5 {Aggressive: Black gambits a pawn for space. | 激進的走法：黑方棄兵換空間。}
+3. dxe5 {Accept it. | 接受棄兵。}
+d4 {This pawn cramps you, so be careful: 4.e3? runs into the Lasker trap. | 這個兵讓你難受，要小心：4.e3? 會掉進拉斯克陷阱。}
+4. Nf3 {Attacks d4 and defends e5. | 攻擊 d4 並保護 e5。}
+Nc6
+5. g3 {Best plan: the bishop on g2 will dominate. | 最好的計畫：g2 的象將統治長斜線。}
+Bg4
+6. Bg2 {Aims through the centre at b7. | 穿過中心瞄準 b7。}
+Qd7
+7. O-O {Safe, while Black is about to castle into your bishop. | 你已安全，黑方卻要入堡到你象的火線上。}
+O-O-O
+8. Qb3 {Queen and bishop together against b7. The attack is faster than Black's. | 后象合力攻擊 b7，你的攻勢比黑方快。}

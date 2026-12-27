@@ -1,0 +1,91 @@
+id: french-advance
+order: 8
+side: white
+level: 2
+eco: C02
+name.en: French, Advance (as White)
+name.zh: 法蘭西：推進變化（白方）
+intro.en: 3.e5 locks the centre and shuts in Black's c8-bishop. You defend d4, then use your space on the kingside.
+intro.zh: 3.e5 封鎖中心，把黑方 c8 象關在裡面。先守好 d4，再利用王翼的空間優勢。
+match: e4 e6
+
+## 1
+id: a3
+name.en: 6.a3 with b4 and g4
+name.zh: 6.a3 接 b4 與 g4
+plan.en: d4 is protected and the knight was pushed back. Develop with Bd3 or Rc1, and expand with h4–h5.
+plan.zh: d4 已守住，黑馬也被趕回去。用 Bd3 或 Rc1 出子，再用 h4–h5 擴張。
+1. e4 {Centre first. | 先佔中心。}
+e6 {The French: Black prepares ...d5. | 法蘭西防禦：準備 ...d5。}
+2. d4 {Take the full centre. | 佔據完整中心。}
+d5
+3. e5 {Gains space and blocks the c8-bishop's future. | 搶空間，也封住 c8 象的出路。}
+c5 {The standard attack on the base of your chain. | 標準的打法：攻擊兵鏈的根部。}
+4. c3 {Supports d4, the most important pawn. | 支援最重要的 d4 兵。}
+Nc6
+5. Nf3 {Another defender of d4. | 再增加一個 d4 的保護者。}
+Qb6 {Attacks d4 and b2. | 攻擊 d4 和 b2。}
+6. a3 {Prepares b4, gaining space on the queenside. | 準備 b4，在后翼搶空間。}
+Nh6 {Heads for f5 to hit d4 again. | 要去 f5，再次攻擊 d4。}
+7. b4 {Follows the plan and removes pressure from c5. | 按計畫推進，解除 c5 的壓力。}
+cxd4
+8. cxd4 {Keep the chain intact. | 保持兵鏈完整。}
+Nf5
+9. Bb2 {The bishop's only job: hold d4. | 這個象的唯一任務：守住 d4。}
+Bd7
+10. g4 {Chases away the piece that attacks d4. | 趕走攻擊 d4 的馬。}
+Nfe7
+11. Nc3 {Develops with the centre fully secured. | 中心穩固，繼續出子。}
+
+## 2
+id: c4
+name.en: 6...c4 closed
+name.zh: 6...c4 封閉變化
+plan.en: The queenside is locked, so play on the kingside: Bh3, O-O, Ng5 or Nh4 and f4–f5.
+plan.zh: 后翼已封閉，改在王翼動手：Bh3、O-O、Ng5 或 Nh4，再推 f4–f5。
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3
+c4 {Stops b4 and eyes b3, but takes all pressure off d4. | 阻止 b4 並盯住 b3，但 d4 也沒有壓力了。}
+7. Nbd2 {Covers b3 and c4. | 看住 b3 和 c4。}
+Na5
+8. g3 {The bishop will go to h3, supporting f4–f5. | 象準備去 h3，支援 f4–f5。}
+Bd7
+9. h4 {Gains space on the side where you'll attack. | 在準備進攻的一側搶空間。}
+Ne7
+10. Bh3 {Looks at e6: the f5-break becomes strong. | 瞄準 e6，之後推 f5 會很有力。}
+
+## 3
+id: bd7
+name.en: 5...Bd7 with Na3–c2
+name.zh: 5...Bd7：Na3–c2 調動
+plan.en: Everything holds d4. Later chase the f5-knight with g4 or trade it with Bd3.
+plan.zh: 所有子力都守住 d4。之後用 g4 趕走 f5 馬，或用 Bd3 換掉它。
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3
+Bd7 {Flexible: waits with the queen. | 靈活：后先不表態。}
+6. Be2 {Simple development, ready to castle. | 簡單出子，準備入堡。}
+Nge7
+7. Na3 {Odd, but the knight is going to c2 to hold d4. | 看起來奇怪，但馬是要到 c2 守 d4。}
+cxd4
+8. cxd4 {Rebuild the chain. | 重建兵鏈。}
+Nf5
+9. Nc2 {Protects d4 a third time. | 第三次保護 d4。}
+Qb6
+10. O-O {King safe, centre safe. | 王和中心都安全。}
+
+## 4
+id: trap
+name.en: The d4-pawn trap
+name.zh: d4 毒兵陷阱
+plan.en: You have won a queen for a single pawn. Trade pieces and win the endgame.
+plan.zh: 你只用一個兵就換到一個后。多換子，贏下殘局。
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6
+6. Bd3 {Seems to leave d4 hanging. It is bait. | 看似丟了 d4，其實是誘餌。}
+cxd4
+7. cxd4 {Now count carefully: can Black take? | 仔細算：黑方能吃嗎？}
+Nxd4 {Greedy. 7...Bd7 first was necessary. | 太貪心，應該先走 7...Bd7。}
+8. Nxd4 {Take. | 吃。}
+Qxd4
+9. Bb5+ {Discovered attack: the bishop checks, the queen on d1 attacks d4. | 閃擊：象將軍，d1 的后同時攻擊 d4。}
+Bd7
+10. Bxd7+ {Keep checking so Black has no time. | 繼續將軍，不給黑方時間。}
+Kxd7
+11. Qxd4 {The queen falls. | 黑后丟了。}

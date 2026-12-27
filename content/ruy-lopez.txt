@@ -1,0 +1,133 @@
+id: ruy-lopez
+order: 4
+side: white
+level: 3
+eco: C60–C99
+name.en: Ruy Lopez
+name.zh: 西班牙開局 Ruy Lopez
+intro.en: The most respected 1.e4 e5 opening. You put long-term pressure on c6 and e5 and slowly build a strong centre. More to learn, but it teaches real chess.
+intro.zh: 1.e4 e5 中最受推崇的開局。對 c6 和 e5 施加長期壓力，慢慢建立強大中心。要學的比較多，但能學到真正的棋理。
+match: e4 e5 Nf3 Nc6 Bb5
+
+## 1
+id: closed
+name.en: Closed, Chigorin
+name.zh: 封閉變化 Chigorin
+plan.en: Play the knight d2–f1–g3 (or e3), keep the centre tension, and look for d5 or an attack on the kingside.
+plan.zh: 馬走 d2–f1–g3（或 e3），維持中心緊張，伺機推 d5 或在王翼進攻。
+1. e4 {Controls d5 and f5 and frees two pieces. | 控制 d5、f5，並解放兩個子。}
+e5
+2. Nf3 {Attacks e5. | 攻擊 e5。}
+Nc6
+3. Bb5 {Pressure on the knight that protects e5. | 對保護 e5 的馬施壓。}
+a6 {Asks the bishop to decide. | 逼象表態。}
+4. Ba4 {Keeps the pressure. 5.Bxc6 and Nxe5 isn't a threat yet, but it's in the air. | 保持壓力。雖然還沒真的威脅吃 c6 再吃 e5，但黑方必須提防。}
+Nf6
+5. O-O {Safe to castle: if ...Nxe4, the open e-file helps you. | 可以放心入堡：若 ...Nxe4，打開的 e 線對你有利。}
+Be7
+6. Re1 {Protects e4, so now Bxc6 followed by Nxe5 is a real threat. | 保護 e4，這下 Bxc6 再 Nxe5 就是真威脅了。}
+b5
+7. Bb3 {From here the bishop looks at f7. | 象在這裡瞄準 f7。}
+d6
+8. c3 {Prepares d4 and makes a home for the bishop on c2. | 準備 d4，也替象留 c2。}
+O-O
+9. h3 {Prevents ...Bg4 before playing d4. | 推 d4 之前先防 ...Bg4。}
+Na5 {Chases the bishop and frees the c-pawn. | 趕象，並讓 c 兵可以前進。}
+10. Bc2 {The bishop is worth keeping: it guards e4 and aims at h7. | 這個象值得保留：守 e4，又對準 h7。}
+c5
+11. d4 {At last the centre. | 終於推進中心。}
+Qc7 {Supports e5. | 支援 e5。}
+12. Nbd2 {The famous tour begins: f1, then g3 or e3. | 著名的馬術之旅開始：先 f1，再 g3 或 e3。}
+
+## 2
+id: berlin
+name.en: Berlin Defence, simple 5.Re1
+name.zh: 柏林防禦：簡明 5.Re1
+plan.en: A healthy, symmetrical position with a slight lead in development. Play c3 or Nc3, Bf4 and take the open e-file.
+plan.zh: 局面健康對稱，你出子稍快。走 c3 或 Nc3、Bf4，控制開放的 e 線。
+1. e4 e5 2. Nf3 Nc6 3. Bb5
+Nf6 {The Berlin: very solid. | 柏林防禦：非常穩固。}
+4. O-O {Offers the e4-pawn, because you can always win it back. | 讓出 e4 兵，因為一定拿得回來。}
+Nxe4
+5. Re1 {The easy way, avoiding the queenless endgame after 5.d4. | 簡單的走法，避開 5.d4 後的無后殘局。}
+Nd6 {Attacks your bishop. | 攻擊你的象。}
+6. Nxe5 {Pawn regained; the e-file is open. | 把兵拿回來，e 線也打開了。}
+Be7
+7. Bf1 {Not a retreat from fear: the bishop is safe and useful later. | 不是害怕才退：象在這裡安全，之後也有用。}
+Nxe5
+8. Rxe5 {The rook is active and hard to chase. | 車很活躍，也不易被驅趕。}
+O-O
+9. d4 {Gains space and opens the c1-bishop. | 搶空間並打開 c1 象。}
+Bf6
+10. Re1 {Back home with a comfortable position. | 車退回原位，局面舒服。}
+
+## 3
+id: exchange
+name.en: Exchange Variation
+name.zh: 兌換變化
+plan.en: You have the healthier pawns: four against three on the kingside can make a passed pawn, while Black's doubled c-pawns can't. Trade pieces and head for the endgame.
+plan.zh: 你的兵形比較健康：王翼四對三可以造出通路兵，黑方的疊 c 兵則不行。多換子，走向殘局。
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6
+4. Bxc6 {Give up the bishop pair to damage the pawns. | 放棄雙象，換取破壞黑方兵形。}
+dxc6
+5. O-O {Now e5 is really threatened. | 現在真的威脅吃 e5。}
+f6 {Protects e5. | 保護 e5。}
+6. d4 {Open the centre and head for the good pawn structure. | 打開中心，走向有利的兵形。}
+exd4
+7. Nxd4 {Central knight and a kingside pawn majority. | 馬在中心，王翼也有多數兵。}
+c5
+8. Nb3 {Offers the queen trade you want. | 提出你想要的換后。}
+Qxd1
+9. Rxd1 {The rook gets the open file for free. | 車免費得到開放線。}
+Bg4
+10. f3 {Gains time on the bishop. | 趕象賺時間。}
+Be6
+11. Nc3 {Develop, then bring the king to f2: it's an endgame already. | 出子，之後王走 f2，因為已經是殘局了。}
+
+## 4
+id: open
+name.en: Open Variation 5...Nxe4
+name.zh: 開放變化 5...Nxe4
+plan.en: Challenge the e4-knight and use the e5-pawn as a spearhead for a kingside attack.
+plan.zh: 挑戰 e4 的馬，並以 e5 兵為先鋒，在王翼進攻。
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O
+Nxe4 {Black takes the pawn and wants active pieces. | 黑方吃兵，追求活躍子力。}
+6. d4 {Open the centre before Black castles. | 趁黑方還沒入堡，打開中心。}
+b5
+7. Bb3 {Keeps the bishop on a good diagonal. | 象保持在好斜線上。}
+d5
+8. dxe5 {Material is equal again and e5 cramps Black. | 子力恢復均等，e5 兵限制黑方。}
+Be6
+9. c3 {Saves a retreat for the bishop on c2. | 替象留好 c2。}
+Bc5
+10. Nbd2 {Asks the e4-knight what it is doing there. | 質問 e4 的馬。}
+O-O
+11. Bc2 {Attacks e4 again and aims at h7. | 再次攻擊 e4，也瞄準 h7。}
+
+## 5
+id: tarrasch-trap
+name.en: Tarrasch Trap (old Steinitz)
+name.zh: 塔拉什陷阱（舊斯坦尼茲）
+plan.en: There is no good answer to f3. After 13...f5 14.f3 Bc5+ 15.Nxc5 Nxc5 16.Bg5 you win a rook for a bishop.
+plan.zh: f3 的威脅無法好好抵擋。13...f5 14.f3 Bc5+ 15.Nxc5 Nxc5 16.Bg5 之後，你用一個象換到一個車。
+1. e4 e5 2. Nf3 Nc6 3. Bb5
+d6 {The old Steinitz: solid but passive. | 舊斯坦尼茲：穩固但被動。}
+4. d4 {Take the centre at once. | 馬上佔中心。}
+Bd7
+5. Nc3 {Protects e4 and develops. | 保護 e4 並出子。}
+Nf6
+6. O-O {Ready for Re1. | 準備 Re1。}
+Be7
+7. Re1 {A quiet move with a deep threat. | 安靜的一步，暗藏殺機。}
+O-O {Looks normal, but it falls into the trap! | 看起來正常，卻掉進陷阱！}
+8. Bxc6 {Start the sequence. | 開始一連串交換。}
+Bxc6
+9. dxe5 {Removes the pawn that held the centre. | 除去支撐中心的兵。}
+dxe5
+10. Qxd8 {Trade queens to pull a rook to d8. | 換后，把車引到 d8。}
+Raxd8
+11. Nxe5 {Wins a pawn, because ...Bxe4 is bad. | 贏得一兵，因為 ...Bxe4 不好。}
+Bxe4
+12. Nxe4 {Opens the e-file. | 打開 e 線。}
+Nxe4
+13. Nd3 {The quiet killer. f3 is coming and the pieces on the e-file are stuck. | 安靜的殺著：接著 f3，e 線上的黑子動彈不得。}

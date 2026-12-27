@@ -1,0 +1,109 @@
+id: slav
+order: 27
+side: black
+level: 2
+eco: D10–D19
+name.en: Slav Defence
+name.zh: 斯拉夫防禦
+intro.en: Protect d5 with the c-pawn so the c8-bishop stays free. Very solid, with a few razor-sharp lines you should know.
+intro.zh: 用 c 兵保護 d5，讓 c8 象保持自由。非常穩固，也有幾個必須知道的尖銳變化。
+match: d4 d5 c4 c6
+
+## 1
+id: main
+name.en: Main line (Dutch) 6.e3
+name.zh: 主線（荷蘭變化）6.e3
+plan.en: White has the bishop pair; you have a solid wall. Break with ...e5 or ...c5.
+plan.zh: 白方有雙象，你有穩固防線。用 ...e5 或 ...c5 突破。
+1. d4
+d5 {Centre. | 佔中心。}
+2. c4
+c6 {Holds d5 and keeps the bishop's diagonal open. | 守 d5，又不擋象的斜線。}
+3. Nf3
+Nf6 {Develop. | 出子。}
+4. Nc3
+dxc4 {Now it's a real threat to keep the pawn with ...b5. | 現在真的威脅用 ...b5 保住兵。}
+5. a4 {Stops ...b5, but weakens b4. | 阻止 ...b5，但削弱 b4。}
+Bf5 {Controls e4 and gets outside the chain. | 控制 e4，象也到了兵鏈外。}
+6. e3
+e6 {Opens the f8-bishop. | 打開 f8 象。}
+7. Bxc4
+Bb4 {Use the weak b4-square. | 利用 b4 弱格。}
+8. O-O
+O-O {King safe. | 王安全。}
+9. Qe2 {Wants e4. | 想推 e4。}
+Bg6 {Step back before e4 comes with tempo. | 在 e4 攻象之前先退。}
+10. Ne5
+Nbd7 {Challenge the knight. | 挑戰馬。}
+11. Nxg6
+hxg6 {A solid king and a half-open h-file. | 王穩固，還有半開放的 h 線。}
+
+## 2
+id: krause
+name.en: Krause Attack 6.Ne5
+name.zh: 克勞澤攻擊 6.Ne5
+plan.en: You have four pawns for the piece and White's king is exposed. Play ...O-O-O or ...O-O and ...e5.
+plan.zh: 你用一子換到四個兵，白王也暴露在外。接著 ...O-O-O 或 ...O-O，再推 ...e5。
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5
+6. Ne5 {Goes after c4 and prepares f3, e4. | 要拿回 c4，並準備 f3、e4。}
+e6 {Develop. | 出子。}
+7. f3
+Bb4 {Pin, and get ready for e4. | 牽制，準備迎接 e4。}
+8. e4 {Seems to trap the bishop. | 看似困住了象。}
+Bxe4 {The famous piece sacrifice. | 著名的棄子。}
+9. fxe4
+Nxe4 {Threatens c3 and ...Qh4+. | 威脅 c3 和 ...Qh4+。}
+10. Bd2
+Qxd4 {Another pawn, and mate on f2 is threatened. | 再吃一兵，還威脅 f2 將死。}
+11. Nxe4
+Qxe4+ {Wins back a knight with check. | 吃回一個馬，還將軍。}
+12. Qe2
+Bxd2+ {Remove the defender with check. | 將軍並除掉防守子。}
+13. Kxd2
+Qd5+ {Keep the king in the open. | 讓白王留在空曠處。}
+14. Kc2
+Na6 {Threatens ...Nb4+. The compensation is real. | 威脅 ...Nb4+，補償十足。}
+
+## 3
+id: exchange
+name.en: Exchange 3.cxd5
+name.zh: 兌換變化 3.cxd5
+plan.en: Symmetrical and calm. Trade a pair of rooks on the c-file and play ...a6 and ...Na5–c4.
+plan.zh: 對稱而平靜。在 c 線換車，再走 ...a6、...Na5–c4。
+1. d4 d5 2. c4 c6
+3. cxd5
+cxd5 {Symmetry. | 對稱。}
+4. Nc3
+Nf6 {Develop. | 出子。}
+5. Nf3
+Nc6 {Develop. | 出子。}
+6. Bf4
+Bf5 {Good bishop outside. | 好象在外面。}
+7. e3
+e6 {Solid. | 穩固。}
+8. Bb5
+Nd7 {Protects c6 and avoids Ne5. | 保護 c6，避開 Ne5 的壓力。}
+9. O-O
+Be7 {Castle next. | 接著入堡。}
+10. Qa4
+Rc8 {Protects c6 and takes the open file. | 保護 c6，佔開放線。}
+
+## 4
+id: quiet
+name.en: Quiet 4.e3
+name.zh: 安靜的 4.e3
+plan.en: White has the bishop pair, you have a solid centre and the h-file. Castle long or play ...Nbd7 and ...e5.
+plan.zh: 白方有雙象，你有穩固中心和 h 線。可長易位，或走 ...Nbd7 再 ...e5。
+1. d4 d5 2. c4 c6 3. Nf3 Nf6
+4. e3 {Shuts in White's own c1-bishop. | 關住了自己的 c1 象。}
+Bf5 {Yours is free. | 你的象是自由的。}
+5. Nc3
+e6 {Solid. | 穩固。}
+6. Nh4 {Hunts the bishop. | 追殺象。}
+Bg6 {Let White take; the h-file opens for you. | 讓白方換，h 線會為你打開。}
+7. Qb3
+Qc7 {Protects b7. | 保護 b7。}
+8. Bd2
+Be7 {Hits the h4-knight. | 對準 h4 馬。}
+9. Nxg6
+hxg6 {Half-open file for the rook. | 車得到半開放線。}

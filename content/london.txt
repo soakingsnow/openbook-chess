@@ -1,0 +1,131 @@
+id: london
+order: 2
+side: white
+level: 1
+eco: D02 / A48
+name.en: London System
+name.zh: 倫敦系統
+intro.en: The same solid set-up against almost everything: d4, Bf4, e3, c3, Nd2, Nf3, Bd3. Little theory, quick to learn, and a real kingside attack.
+intro.zh: 幾乎對付所有黑方走法都用同一個穩固陣型：d4、Bf4、e3、c3、Nd2、Nf3、Bd3。理論少、上手快，又有真正的王翼攻勢。
+match: d4 d5 Bf4; d4 Nf6 Bf4; d4 d5 Nf3 Nf6 Bf4; d4 Nf6 Nf3 e6 Bf4; d4 Nf6 Nf3 g6 Bf4
+
+## 1
+id: main
+name.en: Main set-up with Ne5 and f4
+name.zh: 標準陣型：Ne5 加 f4
+plan.en: The e5-knight is your anchor. Swing the queen to f3 or h5, a rook to f3–h3, and aim everything at h7.
+plan.zh: e5 的馬是你的支柱。后調到 f3 或 h5，車經 f3 到 h3，所有子力指向 h7。
+1. d4 {Controls e5 and c5 and opens the way for the c1-bishop. | 控制 e5 和 c5，替 c1 象開路。}
+d5
+2. Bf4 {The London move: bishop out before e3 locks it in. | 倫敦系統的招牌：在 e3 之前先把象放出來。}
+Nf6
+3. e3 {Supports d4 and opens the f1-bishop. | 支援 d4，也打開 f1 象。}
+c5 {The most testing plan: Black hits d4. | 最具考驗的計畫：攻擊 d4。}
+4. c3 {Keeps the pawn triangle b2–c3–d4 firm. | 維持 b2–c3–d4 的穩固三角兵形。}
+Nc6
+5. Nd2 {Before Nf3, so that ...Qb6 and ...c4 can be answered well. | 先走這匹馬，之後面對 ...Qb6 和 ...c4 才好應付。}
+e6
+6. Ngf3 {Every piece has its square; e5 is under control. | 每個子都有固定位置，也控制了 e5。}
+Bd6 {Offers a trade of your best bishop. | 想換掉你最好的象。}
+7. Bg3 {Don't take: if Black takes on g3, hxg3 opens the h-file for you. | 不要主動換：如果黑方在 g3 換，hxg3 會替你打開 h 線。}
+O-O
+8. Bd3 {Points straight at h7. | 直指 h7。}
+b6
+9. Ne5 {The outpost you were building towards. | 這就是你一直在準備的前哨點。}
+Bb7
+10. f4 {Cements the knight, the famous Stonewall attack shape. | 用兵鞏固馬，形成著名的石牆攻擊陣型。}
+
+## 2
+id: qb6
+name.en: Early ...Qb6 and the ...Bf5 trap
+name.zh: 黑方早走 ...Qb6 與 ...Bf5 陷阱
+plan.en: You are a piece up for two pawns. Trade queens if offered, finish developing with Nf3, Be2 and O-O, and use your extra piece.
+plan.zh: 你多一子，黑方只多兩兵。可以換后就換，走完 Nf3、Be2、O-O，再發揮多一子的優勢。
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nd2
+Qb6 {Attacks b2, the square the bishop left behind. | 攻擊 b2，正是象離開後留下的弱點。}
+6. Qb3 {Offers a queen trade; ...Qxb3 axb3 opens the a-file for you. | 提議換后；若 ...Qxb3 axb3，a 線就為你打開。}
+c4 {Gains space with tempo. | 攻后並搶空間。}
+7. Qc2 {Now ...Bf5 seems to win time, but look closely. | 現在 ...Bf5 看起來能賺先手，但請仔細看。}
+Bf5 {A common mistake. Black counts on ...Qxb2. | 常見的錯誤，黑方指望 ...Qxb2。}
+8. Qxf5 {Take it! Black gets b2, but not the rook. | 吃掉！黑方能吃 b2，但吃不到車。}
+Qxb2
+9. Qb1 {The key move: the queen returns along the diagonal and guards everything. | 關鍵一步：后沿著斜線退回，把所有東西都守住。}
+Qxc3
+10. Ne2 {Develops and chases the queen. White keeps the extra piece. | 出子並驅趕黑后，白方穩穩多一子。}
+
+## 3
+id: kid
+name.en: Against the King's Indian set-up
+name.zh: 對付王翼印度陣型
+plan.en: Black wants ...e5; let it happen, because your bishop is tucked away on h2. Expand on the queenside with b4 and c5.
+plan.zh: 黑方想推 ...e5，就讓他推，因為你的象安全地躲在 h2。接著在后翼用 b4、c5 擴張。
+1. d4 Nf6 {Flexible. Black keeps the centre pawns at home. | 靈活的走法，黑方先不動中心兵。}
+2. Bf4 {The same development works here too. | 同樣的出子方式這裡也適用。}
+g6
+3. e3 {Solid as always. | 一如往常的穩固。}
+Bg7
+4. Nf3 {Controls e5, the square Black wants to use. | 控制黑方想要的 e5 格。}
+O-O
+5. Be2 {Against ...g6 the bishop is better here; d3 would aim at a wall. | 面對 ...g6，象放這裡比較好，放 d3 只會對著一面牆。}
+d6
+6. h3 {Creates h2 as a hiding place for the bishop. | 替象準備 h2 這個藏身處。}
+Nbd7
+7. O-O {Finish development first. | 先完成出子。}
+Qe8 {Prepares ...e5. | 準備 ...e5。}
+8. c4 {With no black pawn on d5, take more space. | 黑方沒有 d5 兵，就多佔一點空間。}
+e5
+9. Bh2 {This is why h3 was useful: the bishop stays on its diagonal. | h3 的用處就在這裡：象仍然留在斜線上。}
+Qe7
+10. Nc3 {A comfortable game with more space. | 局面舒服，空間也較大。}
+
+## 4
+id: bf5
+name.en: Copycat ...Bf5 with 4.c4
+name.zh: 黑方模仿 ...Bf5：用 4.c4 反擊
+plan.en: The a-file is yours. Push b5 to break Black's pawn chain; even without queens the endgame is much easier for White.
+plan.zh: a 線是你的。推 b5 打破黑方兵鏈；即使后換掉了，殘局仍是白方好下得多。
+1. d4 d5 2. Bf4 Nf6 3. e3
+Bf5 {Black copies you, but b7 is now undefended. | 黑方模仿你，但 b7 失去了保護。}
+4. c4 {Switch plans: open the queenside where the bishop is missing. | 改變計畫：從黑象離開的后翼動手。}
+c6
+5. Nc3 {More pressure on d5. | 增加對 d5 的壓力。}
+e6
+6. Qb3 {Hits b7. | 攻擊 b7。}
+Qb6 {Defends by offering a queen trade. | 用換后來防守。}
+7. c5 {Forces Black to decide about the queens. | 逼黑方決定要不要換后。}
+Qxb3
+8. axb3 {Doubled pawns, but the a1-rook is suddenly developed. | 雖然是疊兵，但 a1 車瞬間活了起來。}
+Nbd7
+9. b4 {The threat is b5–b6, tearing the queenside open. | 威脅 b5–b6，撕開整個后翼。}
+
+## 5
+id: greek-gift
+name.en: Bishop sacrifice on h7
+name.zh: h7 棄象攻擊
+plan.en: The knight on e4 attacks the queen and threatens Ng5 with mate on h7. If Black takes it, you win the queen on c5.
+plan.zh: e4 的馬同時攻擊黑后，並威脅 Ng5 後在 h7 將死。如果黑方吃馬，你就吃掉 c5 的后。
+1. d4 d5 2. Bf4 Nf6 3. e3
+e6 {The quiet way. | 比較安靜的走法。}
+4. Nf3 {Develop and watch e5. | 出子並控制 e5。}
+Bd6
+5. Bg3 {Keep the tension; let Black open the h-file if they wish. | 保持緊張，黑方要換就讓他替你開 h 線。}
+O-O
+6. Bd3 {Eyes on h7 from the start. | 一開始就盯著 h7。}
+c5
+7. c3 {Holds d4. | 守住 d4。}
+Nc6
+8. Nbd2 {Ready for e4 or Ne5. | 準備 e4 或 Ne5。}
+Qe7 {Aims for ...e5. | 打算推 ...e5。}
+9. Ne5 {Stops it by occupying the square. | 直接佔住這格，阻止黑方。}
+Nd7 {Removes the defender of h7! | 把保護 h7 的馬走開了！}
+10. Nxd7 {Trade the knights so h7 is left alone. | 換馬，讓 h7 無人看守。}
+Bxd7
+11. Bxd6 {Draws the queen to d6. | 把后引到 d6。}
+Qxd6
+12. dxc5 {Now the queen has to recapture on c5. | 逼黑后到 c5 吃回。}
+Qxc5 {Natural, and losing. | 自然，但會輸。}
+13. Bxh7+ {The classic sacrifice. | 經典的棄象。}
+Kxh7
+14. Qh5+ {Brings the queen in with check. | 帶著將軍把后調進來。}
+Kg8
+15. Ne4 {The point: attacks the queen and heads for g5. ...dxe4 loses to Qxc5. | 重點在這：攻擊后，同時要去 g5。若 ...dxe4，Qxc5 得后。}

@@ -1,0 +1,137 @@
+id: french
+order: 22
+side: black
+level: 2
+eco: C00–C19
+name.en: French Defence
+name.zh: 法蘭西防禦
+intro.en: Let White have space, then attack the pawn chain with ...c5 and ...f6. Clear strategic plans; the price is a slow c8-bishop.
+intro.zh: 先讓白方佔空間，再用 ...c5 和 ...f6 攻擊兵鏈。戰略清楚，代價是 c8 象比較慢。
+match: e4 e6
+
+## 1
+id: advance
+name.en: Advance 3.e5
+name.zh: 推進變化 3.e5
+plan.en: Keep pressing d4. Use the c-file with ...Rc8, and break with ...f6 when you're ready.
+plan.zh: 持續壓迫 d4。用 ...Rc8 佔 c 線，準備好後以 ...f6 突破。
+1. e4
+e6 {Prepares ...d5. | 準備 ...d5。}
+2. d4
+d5 {Challenge e4. | 挑戰 e4。}
+3. e5 {Locks the centre. | 封鎖中心。}
+c5 {Always hit the base of the chain. | 永遠攻擊兵鏈的根部。}
+4. c3
+Nc6 {Second attacker on d4. | 第二個攻擊 d4 的子。}
+5. Nf3
+Qb6 {Third attacker, and b2 is hit too. | 第三個攻擊者，同時瞄準 b2。}
+6. a3
+Nh6 {The knight goes to f5 for a fourth. | 馬要去 f5，成為第四個攻擊者。}
+7. b4
+cxd4 {Exchange before White plays bxc5. | 在白方 bxc5 之前先換。}
+8. cxd4
+Nf5 {Every piece hits d4. | 所有子力都打 d4。}
+9. Bb2
+Bd7 {Develop and free c8 for a rook. | 出子，並空出 c8 給車。}
+10. Be2
+Be7 {Ready to castle. | 準備入堡。}
+11. O-O
+O-O {Next ...f6 or ...a5 opens a second front. | 接著 ...f6 或 ...a5 開闢第二戰線。}
+
+## 2
+id: exchange
+name.en: Exchange 3.exd5
+name.zh: 兌換變化 3.exd5
+plan.en: It's symmetrical, so play for active pieces: ...Rae8, ...Nh5 or ...Ne4. Don't be afraid to unbalance.
+plan.zh: 局面對稱，就比誰的子更活躍：...Rae8、...Nh5 或 ...Ne4。不要怕打破平衡。
+1. e4 e6 2. d4 d5
+3. exd5
+exd5 {Your problem bishop is free. | 你的問題象自由了。}
+4. Nf3
+Nf6 {Natural. | 自然出子。}
+5. Bd3
+Bd6 {Mirror while it's good. | 好的走法就照樣模仿。}
+6. O-O
+O-O {King safe. | 王安全。}
+7. Bg5 {The first pin. | 先手牽制。}
+Bg4 {Answer with the same pin. | 用同樣的牽制回應。}
+8. Nbd2
+Nbd7 {Protects f6. | 保護 f6。}
+9. c3
+c6 {Protects d5 and opens c7 for the queen. | 保護 d5，並替后空出 c7。}
+10. Qc2
+Qc7 {Connects the rooks; play begins now. | 雙車相連，中局現在開始。}
+
+## 3
+id: tarrasch
+name.en: Tarrasch 3.Nd2
+name.zh: 塔拉什變化 3.Nd2
+plan.en: You have the half-open f-file and active pieces for a weak e6-pawn. Aim for ...e5.
+plan.zh: 你有半開放的 f 線和活躍子力，代價是 e6 弱兵。目標是推 ...e5。
+1. e4 e6 2. d4 d5
+3. Nd2 {Avoids the ...Bb4 pin. | 避開 ...Bb4 的牽制。}
+Nf6 {Provokes e5. | 引誘 e5。}
+4. e5
+Nfd7 {The knight will help hit the chain. | 這個馬會協助攻擊兵鏈。}
+5. Bd3
+c5 {Base of the chain. | 打兵鏈根部。}
+6. c3
+Nc6 {More pressure on d4. | 增加對 d4 的壓力。}
+7. Ne2
+cxd4 {Fix the target. | 固定目標。}
+8. cxd4
+f6 {Now attack the head of the chain as well. | 現在也攻擊兵鏈的頂端。}
+9. exf6
+Nxf6 {Pieces come alive. | 子力活起來了。}
+10. O-O
+Bd6 {Controls e5 and looks at h2. | 控制 e5 並瞄準 h2。}
+11. Nf3
+O-O {The f8-rook joins immediately. | f8 車立刻加入戰鬥。}
+
+## 4
+id: winawer
+name.en: Winawer 3.Nc3 Bb4
+name.zh: 維納韋爾變化 3.Nc3 Bb4
+plan.en: White has two bishops and an attack; you have the better pawns. Hold the king, then hit d4 and c3 with ...cxd4 and ...f5 or ...f6.
+plan.zh: 白方有雙象和攻勢，你有較好的兵形。先守好王，再用 ...cxd4 和 ...f5 或 ...f6 反擊。
+1. e4 e6 2. d4 d5
+3. Nc3 {Protects e4. | 保護 e4。}
+Bb4 {Pins the protector. | 牽制保護者。}
+4. e5
+c5 {You know this one by now. | 熟悉的一步。}
+5. a3
+Bxc3+ {Damage the pawns. | 破壞兵形。}
+6. bxc3
+Ne7 {Flexible: covers f5 and g6. | 靈活：照顧 f5 和 g6。}
+7. Qg4 {Attacks g7. | 攻擊 g7。}
+O-O {Protects g7 and trusts the defence. | 保護 g7，相信自己的防守。}
+8. Bd3
+Nbc6 {Develop and hit d4. | 出子並攻擊 d4。}
+9. Qh5 {Threatens mate on h7. | 威脅 h7 將死。}
+Ng6 {Blocks the bishop. | 擋住象。}
+10. Nf3
+Qc7 {Pressure on e5 and c3. | 對 e5 和 c3 施壓。}
+
+## 5
+id: kia
+name.en: King's Indian Attack 2.d3
+name.zh: 王翼印度攻擊 2.d3
+plan.en: White attacks on the kingside; you storm the queenside with ...a5–a4, ...b4 and ...Ba6.
+plan.zh: 白方攻王翼，你用 ...a5–a4、...b4、...Ba6 猛攻后翼。
+1. e4 e6
+2. d3 {A quiet system. | 安靜的體系。}
+d5 {Take your space. | 拿下空間。}
+3. Nd2
+Nf6 {Develop. | 出子。}
+4. Ngf3
+c5 {More space on the queenside. | 在后翼搶更多空間。}
+5. g3
+Nc6 {Controls e5 and d4. | 控制 e5 和 d4。}
+6. Bg2
+Be7 {Prepare to castle. | 準備入堡。}
+7. O-O
+O-O {Done; now the race. | 完成，接著比速度。}
+8. Re1 {Prepares e5. | 準備 e5。}
+b5 {Start before White does. | 比白方先動手。}
+9. e5
+Nd7 {Next ...a5, ...b4 and ...a4. | 接著 ...a5、...b4、...a4。}

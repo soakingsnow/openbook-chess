@@ -1,0 +1,106 @@
+id: alapin
+order: 7
+side: white
+level: 1
+eco: B22
+name.en: Alapin (vs Sicilian)
+name.zh: 阿拉平變化（對付西西里）
+intro.en: 2.c3 against the Sicilian. You simply want d4 with a full pawn centre, and you skip mountains of Open Sicilian theory.
+intro.zh: 用 2.c3 對付西西里防禦。目標很單純：推 d4 建立完整中心，跳過開放西西里的大量理論。
+match: e4 c5
+
+## 1
+id: nf6
+name.en: 2...Nf6 3.e5 Nd5
+name.zh: 2...Nf6 3.e5 Nd5
+plan.en: Finish with O-O, Re1 and Be3 or Bg5. Black's structure is solid; your pieces are a little freer.
+plan.zh: 接著 O-O、Re1、Be3 或 Bg5。黑方結構穩固，但你的子力稍微自由一些。
+1. e4 {Centre and open lines. | 佔中心、開線路。}
+c5 {The Sicilian: Black fights for d4 from the side. | 西西里防禦：從側面爭奪 d4。}
+2. c3 {Prepares d4 so that a pawn can recapture. | 準備 d4，讓兵可以吃回。}
+Nf6 {Attacks e4, now that c3 is taken from your knight. | 攻擊 e4，因為 c3 被兵佔住，馬去不了。}
+3. e5 {Push past and gain time. | 往前推，賺取時間。}
+Nd5
+4. d4 {Build the centre as planned. | 按計畫建立中心。}
+cxd4
+5. Nf3 {Develop first; the pawn on d4 won't run away. | 先出子，d4 的兵跑不掉。}
+Nc6
+6. cxd4 {Now the centre is complete. | 中心完成。}
+d6 {Attacks e5. | 攻擊 e5。}
+7. Bc4 {Develops with tempo on the knight. | 出子並攻馬。}
+Nb6
+8. Bb5 {Pins the c6-knight, which helps you hold e5. | 牽制 c6 馬，等於幫忙守 e5。}
+dxe5
+9. Nxe5 {The central knight adds a second attacker on c6. | 中心的馬成為 c6 的第二個攻擊者。}
+Bd7
+10. Nxd7 {Take the bishop: an easy, pleasant position. | 換掉象，局面簡單舒服。}
+Qxd7
+11. Nc3 {Develop, castle, and use the open lines. | 出子、入堡，利用開放線路。}
+
+## 2
+id: d5
+name.en: 2...d5 3.exd5 Qxd5
+name.zh: 2...d5 3.exd5 Qxd5
+plan.en: A classic isolated-pawn position: knight to e5, bishop to g5, rook lift to e3–h3. Attack before the endgame arrives.
+plan.zh: 典型的孤兵局面：馬到 e5、象到 g5、車經 e3 到 h3。在進入殘局之前發動攻擊。
+1. e4 c5 2. c3
+d5 {Strikes at once; the queen can't be chased by Nc3. | 立刻反擊；因為 c3 有兵，Nc3 趕不了后。}
+3. exd5 {The clean choice. | 乾淨俐落的選擇。}
+Qxd5
+4. d4 {Take your share of the centre. | 拿下你的中心。}
+Nf6
+5. Nf3 {Development and control of e5. | 出子並控制 e5。}
+e6
+6. Bd3 {Aims at h7. | 瞄準 h7。}
+Nc6
+7. O-O {King safety before opening the centre. | 打開中心前先顧好王。}
+cxd4
+8. cxd4 {Accept the isolated pawn: it gives you space and e5. | 接受孤兵：它帶來空間和 e5 據點。}
+Be7
+9. Nc3 {Now the knight does hit the queen. | 現在馬終於能攻擊后了。}
+Qd6
+10. Re1 {Prepares Ne5 and a rook lift. | 準備 Ne5 與車的調動。}
+
+## 3
+id: e6
+name.en: 2...e6 with 4.exd5
+name.zh: 2...e6，走 4.exd5
+plan.en: Black has an isolated d5-pawn. Block it with a knight on d4 or a bishop on e3, trade pieces, and attack it.
+plan.zh: 黑方有孤立的 d5 兵。用馬在 d4 或象在 e3 擋住它，換子之後再圍攻。
+1. e4 c5 2. c3
+e6 {Prepares ...d5 in French style. | 以法蘭西的方式準備 ...d5。}
+3. d4 {Full centre. | 完整中心。}
+d5
+4. exd5 {Opens the game and avoids French theory. | 打開局面，也避開法蘭西理論。}
+exd5
+5. Nf3 {Develops and watches e5 and d4. | 出子並控制 e5、d4。}
+Nc6
+6. Bb5 {Pins the defender of d4 and e5. | 牽制控制 d4、e5 的馬。}
+Bd6
+7. dxc5 {Gives Black the isolated pawn and costs the bishop a move. | 讓黑方得到孤兵，象也多走一步。}
+Bxc5
+8. O-O {Safe and ready. | 安全就緒。}
+Nge7
+9. Nbd2 {Heads for b3. | 目標是 b3。}
+O-O
+10. Nb3 {Gains time on the bishop and controls d4. | 攻象賺時間，並控制 d4。}
+
+## 4
+id: d6
+name.en: 2...d6 with a big centre
+name.zh: 2...d6：建立大中心
+plan.en: You have the full pawn centre. Castle, play Re1 and Be3, and choose between e5 and d5.
+plan.zh: 你擁有完整的兵中心。入堡、Re1、Be3，再選擇推 e5 或 d5。
+1. e4 c5 2. c3
+d6 {Modest: lets you build the ideal centre. | 保守的走法，讓你建立理想中心。}
+3. d4 {Exactly what c3 was for. | 這正是 c3 的目的。}
+Nf6 {Attacks e4. | 攻擊 e4。}
+4. Bd3 {Protects e4 and develops. | 保護 e4 並出子。}
+cxd4
+5. cxd4 {Two centre pawns against one. | 中心二對一。}
+g6
+6. Nc3 {The knight finally gets its best square. | 馬終於有了最好的位置。}
+Bg7
+7. h3 {Stops ...Bg4, which would attack d4's defender. | 防止 ...Bg4 攻擊保護 d4 的馬。}
+O-O
+8. Nf3 {Everything is protected and you have more space. | 一切都有保護，空間也更大。}

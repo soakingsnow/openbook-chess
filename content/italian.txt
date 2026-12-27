@@ -1,0 +1,126 @@
+id: italian
+order: 1
+side: white
+level: 1
+eco: C50–C59
+name.en: Italian Game
+name.zh: 義大利開局
+intro.en: Bishop to c4, eyes on f7, quick castling. The best first opening for White: natural moves, clear plans, and enough traps to win quick games.
+intro.zh: 象出到 c4 瞄準 f7，迅速入堡。最適合白方入門的開局：走法自然、計畫清楚，還有不少能速勝的陷阱。
+match: e4 e5 Nf3 Nc6 Bc4
+
+## 1
+id: pianissimo
+name.en: Giuoco Pianissimo (slow build-up)
+name.zh: 慢棋體系 Giuoco Pianissimo
+plan.en: Bring the d2-knight via f1 to g3 or e3, keep the bishop safe on b3, then push d3–d4 when every piece is ready. Nothing is forced, so understanding the plan matters more than memory.
+plan.zh: 把 d2 的馬經 f1 調到 g3 或 e3，象躲在 b3，等所有子力就位後再推 d3–d4。這個變化沒有強制手順，理解計畫比死背重要。
+1. e4 {Takes the centre and opens lines for the queen and the f1-bishop. | 佔領中心，同時打開后和 f1 象的線路。}
+e5 {Black claims an equal share of the centre. | 黑方也在中心佔一席之地。}
+2. Nf3 {Develops and attacks the e5-pawn at once. | 出子的同時馬上攻擊 e5 兵。}
+Nc6 {Defends e5 with a natural developing move. | 自然出子，順便保護 e5。}
+3. Bc4 {The Italian bishop: it points at f7, the square only the king protects. | 「義大利象」：瞄準 f7，那是只有黑王保護的弱點。}
+Bc5 {Black mirrors the idea and looks at f2. | 黑方照樣模仿，瞄準 f2。}
+4. c3 {Prepares d4 and gives the bishop a retreat square on c2. | 準備推 d4，也替象留好 c2 的退路。}
+Nf6 {Hits e4, asking White how it will be defended. | 攻擊 e4，問白方要怎麼保護。}
+5. d3 {Solid: e4 is protected and the centre stays closed for now. | 穩健：保護 e4，暫時不打開中心。}
+d6 {Black does the same. | 黑方同樣穩固中心。}
+6. O-O {King to safety before anything opens. | 在局面打開之前先把王藏好。}
+O-O
+7. Re1 {Supports e4 and frees f1 for the knight's tour. | 支援 e4，並空出 f1 給馬轉移用。}
+a6 {Makes room for the bishop on a7. | 替黑象準備 a7 的退路。}
+8. Bb3 {Steps away early, so ...Na5 or ...b5 no longer gains time. | 提早退象，讓 ...Na5 或 ...b5 賺不到先手。}
+Ba7
+9. h3 {Stops the annoying pin ...Bg4 before pushing d4. | 先防止 ...Bg4 的討厭牽制，再考慮推 d4。}
+h6 {Black prevents Bg5 for the same reason. | 黑方同理防止 Bg5。}
+10. Nbd2 {The knight starts its journey: d2–f1–g3. | 馬開始長征：d2–f1–g3。}
+Re8
+11. Nf1 {Next is Ng3, eyeing f5. White is fully ready for d4. | 下一步 Ng3 盯住 f5 格，之後隨時可以推 d4。}
+
+## 2
+id: center
+name.en: Centre Attack 5.d4
+name.zh: 中心突破 5.d4
+plan.en: You have an isolated d4-pawn but freer pieces and the open e-file. Put rooks on e1 and c1, a knight on e5 or c5, and trade off the d5-knight when it helps you.
+plan.zh: 你有一個孤立的 d4 兵，換來更活躍的子力和開放的 e 線。車放 e1、c1，馬跳 e5 或 c5，時機合適就換掉 d5 的馬。
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6
+5. d4 {The direct way: hit the bishop and take over the centre. | 最直接的走法：攻擊象並搶佔中心。}
+exd4
+6. cxd4 {Two pawns side by side in the centre, and the bishop must move. | 兩個兵並排佔據中心，黑象必須走開。}
+Bb4+ {The only good reply: check first, so White has no time for d5. | 唯一的好應手：先將軍，不讓白方有時間推 d5。}
+7. Bd2 {Simplest. It blocks the check without giving up a pawn. | 最簡單的應法：擋住將軍而且不棄兵。}
+Bxd2+
+8. Nbxd2 {Recaptures while developing and keeps e4 protected. | 吃回的同時出子，也保護了 e4。}
+d5 {Black must strike back, or the centre will roll forward. | 黑方必須反擊，否則白方中心會一路推進。}
+9. exd5 {Opens the position while Black's king is still in the middle. | 趁黑王還在中心時打開局面。}
+Nxd5
+10. Qb3 {Doubles up on d5 and f7 along the same diagonal. | 后象同線，同時壓迫 d5 和 f7。}
+Nce7 {Holds d5. | 守住 d5。}
+11. O-O {Safety first; the pressure isn't going away. | 先入堡，壓力不會消失。}
+O-O
+12. Rfe1 {Takes the open file. White's pieces are the more active ones. | 佔據開放線。白方子力比較活躍。}
+
+## 3
+id: two-knights
+name.en: Two Knights 4.Ng5, main line
+name.zh: 雙馬防禦 4.Ng5 主線
+plan.en: You are a pawn up; Black has faster development. Castle, meet threats calmly, and use the healthier pawns (Black has a weak a- and c-pawn) in the long run.
+plan.zh: 你多一個兵，黑方則出子較快。先入堡、冷靜化解威脅，長期利用黑方 a 兵和 c 兵的弱點。
+1. e4 e5 2. Nf3 Nc6 3. Bc4
+Nf6 {The Two Knights: Black attacks e4 instead of copying. | 雙馬防禦：黑方不模仿，而是攻擊 e4。}
+4. Ng5 {Attacks f7 a second time. Black cannot defend it with a piece. | 第二次攻擊 f7，黑方沒有子可以直接保護。}
+d5 {Blocks the bishop's diagonal, the only good defence. | 擋住象的斜線，這是唯一的好防守。}
+5. exd5 {Takes the pawn and reopens the question on c6. | 吃兵，並攻擊 c6 的馬。}
+Na5 {Best: hits the bishop instead of recapturing. | 最佳應手：先攻擊象，不急著吃回。}
+6. Bb5+ {Saves the bishop with check. | 帶著將軍把象救走。}
+c6
+7. dxc6 {Wins a pawn and leaves Black's structure loose. | 多得一兵，並讓黑方兵形鬆散。}
+bxc6
+8. Be2 {Calm retreat; it also protects the knight's route back. | 冷靜退回，也照應馬的退路。}
+h6
+9. Nf3 {Back home, attacking e5. | 馬回到 f3，順便攻擊 e5。}
+e4 {Black gains time with every pawn move. | 黑方用兵步步賺取時間。}
+10. Ne5 {The most active square: in the middle of the board. | 最活躍的位置：棋盤正中央。}
+Bd6 {Challenges the knight. | 挑戰這匹馬。}
+11. d4 {Supports the knight and prepares to develop the c1-bishop. | 支援馬，也讓 c1 象能出動。}
+exd3 {En passant, otherwise White is simply solid. | 吃過路兵，否則白方就很穩固了。}
+12. Nxd3 {Still a pawn up. Castle next and develop calmly. | 仍然多一兵，接著入堡慢慢出子。}
+
+## 4
+id: fried-liver
+name.en: Fried Liver Attack
+name.zh: 炸肝攻擊 Fried Liver
+plan.en: The black king is stuck in the centre. Keep adding pieces to the attack on d5 (Bxd5, Re1, Bg5) and don't rush to win material back.
+plan.zh: 黑王被困在中心。持續增加對 d5 的攻擊（Bxd5、Re1、Bg5），不必急著把子力拿回來。
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5
+Nxd5 {The natural recapture, and the mistake you are hoping for. | 看似自然的吃回，正是你等待的錯誤。}
+6. Nxf7 {The sacrifice! It forks queen and rook, so the king must take. | 棄馬！同時攻擊后和車，黑王只能吃。}
+Kxf7
+7. Qf3+ {Check, and a second attack on d5. | 將軍，同時第二次攻擊 d5。}
+Ke6 {The only way to keep the d5-knight, but the king walks into the open. | 唯一能保住 d5 馬的走法，但黑王走到了棋盤中央。}
+8. Nc3 {A third attacker on the pinned knight. | 第三個子加入攻擊被牽制的馬。}
+Nb4 {Defends d5 and eyes c2. | 保護 d5，並盯著 c2。}
+9. O-O {Ignore c2. The king is safe and the rook is coming to e1. | 不用理會 c2。王安全了，車馬上來 e1。}
+c6
+10. d4 {Opens every line towards the king. Black is very hard-pressed. | 打開所有通往黑王的線路，黑方極難防守。}
+
+## 5
+id: evans
+name.en: Evans Gambit
+name.zh: 伊凡斯棄兵 Evans Gambit
+plan.en: You gave one pawn for a big centre and fast attack. Keep the initiative: the a3-bishop stops Black castling, and Re1, Qb3 and Nbd2 come quickly.
+plan.zh: 你用一個兵換到強大中心和快速進攻。保持主動：a3 的象阻止黑方入堡，接著 Re1、Qb3、Nbd2 快速跟上。
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5
+4. b4 {A pawn to drag the bishop away and win time for c3 and d4. | 用一個兵引開黑象，賺取時間走 c3 和 d4。}
+Bxb4
+5. c3 {Hits the bishop and prepares d4. | 攻擊象，同時準備 d4。}
+Ba5 {Keeps the c3-pawn pinned to some tactics. | 停在 a5，牽制 c3 一帶。}
+6. d4 {The point of the gambit: full control of the centre. | 棄兵的目的：完全掌控中心。}
+exd4
+7. O-O {Development over pawns; the king is ready for open lines. | 出子比吃兵重要，王也準備好面對開放局面。}
+Nge7 {Solid: prepares ...d5 and castling. | 穩健：準備 ...d5 和入堡。}
+8. cxd4 {The ideal pawn centre. | 理想的中心雙兵。}
+d5 {Black returns the time to break the centre. | 黑方抓緊時間打破中心。}
+9. exd5 {Opens the e-file towards the uncastled king. | 打開 e 線，直指還沒入堡的黑王。}
+Nxd5
+10. Ba3 {Stops kingside castling. That is worth the pawn. | 阻止黑方短易位，這就值一個兵了。}

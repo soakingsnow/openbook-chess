@@ -1,0 +1,74 @@
+id: anti-scandinavian
+order: 10
+side: white
+level: 1
+eco: B01
+name.en: Against the Scandinavian
+name.zh: 對付斯堪地那維亞
+intro.en: Black brings the queen out early. Develop by attacking it, take space with d4, and you keep a small but lasting edge.
+intro.zh: 黑方很早就出后。一邊攻后一邊出子，再用 d4 佔空間，就能保持小而持久的優勢。
+match: e4 d5
+
+## 1
+id: qa5
+name.en: Main line 3...Qa5
+name.zh: 主線 3...Qa5
+plan.en: Castle long and push d5 to open the centre, or Ne5 and g4 to gain space against the bishop.
+plan.zh: 長易位後推 d5 打開中心，或用 Ne5、g4 攻擊象並搶空間。
+1. e4 {Centre. | 佔中心。}
+d5 {Challenges e4 on move one. | 第一步就挑戰 e4。}
+2. exd5 {Take and bring the queen out. | 吃掉，把后引出來。}
+Qxd5
+3. Nc3 {Develops with a gain of time. | 攻后出子，賺一步。}
+Qa5 {The classical square. | 傳統的位置。}
+4. d4 {Take the centre you were given. | 拿下對方讓出的中心。}
+Nf6
+5. Nf3 {Natural development. | 自然出子。}
+c6 {Gives the queen a way back. | 替后留退路。}
+6. Bc4 {Active, looking at f7 and e6. | 活躍，瞄準 f7 和 e6。}
+Bf5
+7. Bd2 {Sets up a discovered attack on the queen. | 準備對后發動閃擊。}
+e6
+8. Nd5 {Uses it: the d2-bishop attacks the queen. | 發動閃擊：d2 象攻后。}
+Qd8
+9. Nxf6+ {Trade a good defender. | 換掉重要的防守子。}
+Qxf6
+10. Qe2 {Prepares long castling and the d5 push. | 準備長易位並推 d5。}
+
+## 2
+id: qd6
+name.en: Modern 3...Qd6
+name.zh: 現代變化 3...Qd6
+plan.en: Your long-diagonal bishop is strong. Play h3, Bf4 with tempo on the queen, and Re1.
+plan.zh: 你的長斜線象很強。接著 h3、Bf4 攻后、Re1。
+1. e4 d5 2. exd5 Qxd5 3. Nc3
+Qd6 {Stays central, but it can still be hit by Bf4. | 留在中心，但之後會被 Bf4 攻擊。}
+4. d4 {Centre and an open diagonal for the bishop. | 佔中心，並打開象的斜線。}
+Nf6
+5. Nf3 {Watches e5. | 控制 e5。}
+c6
+6. g3 {Prepares both Bf4 and Bg2. | 同時準備 Bf4 和 Bg2。}
+Bg4
+7. Bg2 {Protects f3 and rules the diagonal. | 保護 f3，控制長斜線。}
+e6
+8. O-O {More space and easy development. | 空間較大，出子順暢。}
+
+## 3
+id: nf6
+name.en: 2...Nf6
+name.zh: 2...Nf6
+plan.en: You have the bigger centre. Play Qd2 and Bh6, or Rc1 and d5 when Black hits d4.
+plan.zh: 你的中心較大。走 Qd2、Bh6，或在黑方攻擊 d4 時用 Rc1、d5 應對。
+1. e4 d5 2. exd5
+Nf6 {Wants to recapture with the knight. | 想用馬吃回。}
+3. d4 {Don't cling to the pawn; take the centre. | 不要死守那個兵，拿中心。}
+Nxd5
+4. Nf3 {Develop before chasing. | 先出子，再趕馬。}
+g6
+5. c4 {Now chase the knight and gain space. | 現在趕馬並搶空間。}
+Nb6
+6. Nc3 {Supports d5 and e4. | 支援 d5 和 e4。}
+Bg7
+7. h3 {Stops ...Bg4, Black's best way to attack d4. | 防止 ...Bg4，那是黑方攻擊 d4 的最佳方式。}
+O-O
+8. Be3 {Holds d4 firmly. | 牢牢守住 d4。}
