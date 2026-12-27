@@ -54,6 +54,7 @@ const S = {
   err_notfound: ['{w} 找不到這個帳號，請檢查拼字。', '{w}: no such user. Check the spelling.'],
   err_busy: ['{w} 太忙了，請一分鐘後再試。', '{w} is busy. Try again in a minute.'],
   err_network: ['連不上 {w}，請檢查網路後再試。', 'Could not reach {w}. Check your connection and try again.'],
+  ccFallback: ['Chess.com 有時會擋下自動連線。你可以先下載棋譜檔，再用「選擇 PGN 檔案」匯入：', 'Chess.com sometimes blocks automatic requests. You can download your games and load them with “choose a PGN file”:'],
   err_empty: ['{w} 沒有可分析的標準對局。', '{w}: no standard games to analyse.'],
   err_pgn: ['這個檔案裡沒有可讀的對局。', 'No readable games in this file.'],
   needName: ['請先輸入至少一個帳號。', 'Enter at least one username first.'],

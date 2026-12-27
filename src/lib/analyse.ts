@@ -101,6 +101,8 @@ export async function analyse(
         if (!e) continue;
         const san = game.moves[ply];
         if (e.sans.has(san)) continue;
+        // Another reply to the very first position of a course is a different opening, not a slip.
+        if (ply === start) break;
         const sid = keys[ply] + san;
         const slip = slips.get(sid) ?? {
           courseId: course.id, lineId: e.lineId, ply: e.ply, fen: e.fen, played: san, expected: e.san, games: 0, score: 0,

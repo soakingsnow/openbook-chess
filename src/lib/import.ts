@@ -105,12 +105,12 @@ export function fromPgn(text: string, known: string[] = []): Game[] {
     const white = tag(b, 'White').toLowerCase() === user;
     const r = tag(b, 'Result');
     const moves = cleanSans(b).slice(0, PLIES);
-    if (moves.length < 4) return [];
+    if (moves.length < 4 || !/^(1-0|0-1|1\/2-1\/2)$/.test(r)) return []; // unfinished games have no score
     return [{
       id: 'p:' + (tag(b, 'Site') + tag(b, 'Link') + tag(b, 'UTCDate') + tag(b, 'UTCTime') || String(i)),
       side: white ? 'white' as const : 'black' as const,
       score: r === '1-0' ? (white ? 1 : 0) : r === '0-1' ? (white ? 0 : 1) : 0.5,
-      moves, time: Math.floor((Date.parse(tag(b, 'UTCDate').replace(/\./g, '-')) || 0) / 1000),
+      moves, time: Math.floor((Date.parse(`${tag(b, 'UTCDate').replace(/\./g, '-')}T${tag(b, 'UTCTime') || '00:00:00'}Z`) || 0) / 1000),
     }];
   });
 }

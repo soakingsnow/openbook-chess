@@ -56,6 +56,15 @@ describe('analysis', () => {
   });
 });
 
+describe('choices', () => {
+  it('treats 2.Nf3 against the Sicilian as a choice, but a later change as a slip', async () => {
+    const open = [1, 1].map((s) => game('white', 'e4 c5 Nf3 d6 d4 cxd4', s));
+    expect((await analyse(open, all, eco)).slips).toEqual([]);
+    const late = [1, 1].map((s) => game('white', 'e4 c5 c3 Nf6 d3 Nc6', s));
+    expect((await analyse(late, all, eco)).slips[0]).toMatchObject({ courseId: 'alapin', played: 'd3', expected: 'e5' });
+  });
+});
+
 describe('import', () => {
   it('reads Chess.com games', () => {
     const g = { rules: 'chess', uuid: 'x', end_time: 5, white: { username: 'Me', result: 'resigned' }, black: { username: 'You', result: 'win' },
@@ -71,7 +80,7 @@ describe('import', () => {
   });
   it('finds the user in a PGN file', () => {
     const one = (w: string, b: string, r: string, n: number) => `[Event "x"]\n[Site "s${n}"]\n[White "${w}"]\n[Black "${b}"]\n[Result "${r}"]\n\n1. e4 e5 2. Nf3 Nc6 ${r}\n\n`;
-    const gs = fromPgn(one('Me', 'A', '1-0', 1) + one('B', 'Me', '1-0', 2) + one('Me', 'C', '1/2-1/2', 3));
+    const gs = fromPgn(one('Me', 'A', '1-0', 1) + one('B', 'Me', '1-0', 2) + one('Me', 'C', '1/2-1/2', 3) + one('Me', 'D', '*', 4));
     expect(gs.map((g) => [g.side, g.score])).toEqual([['white', 1], ['black', 0], ['white', 0.5]]);
   });
   it('cleans PGN noise', () => {

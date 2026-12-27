@@ -9,6 +9,12 @@ import type { useStore } from '../lib/store';
 import { train } from '../session';
 import { openingName, t, type Key } from '../i18n';
 
+/** "2026/12", "2026/11", ... newest first */
+const lastMonths = (n: number) => Array.from({ length: n }, (_, i) => {
+  const now = new Date(), d = new Date(now.getFullYear(), now.getMonth() - i, 1);
+  return `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, '0')}`;
+});
+
 const pct = (x: { score: number; games: number }) => Math.round((x.score / x.games) * 100);
 
 export function Games({ s, saved }: { s: State; saved: ReturnType<typeof useStore>['saved'] }) {
@@ -18,6 +24,7 @@ export function Games({ s, saved }: { s: State; saved: ReturnType<typeof useStor
   const [busy, setBusy] = useState('');
   const [errors, setErrors] = useState<string[]>([]);
   const [form, setForm] = useState(!report);
+  const [blocked, setBlocked] = useState(false);
 
   const digest = async (games: Game[]) => {
     const unique = [...new Map(games.map((g) => [g.id, g])).values()].sort((a, b) => b.time - a.time);
@@ -31,7 +38,7 @@ export function Games({ s, saved }: { s: State; saved: ReturnType<typeof useStor
     const accounts = { chesscom: names.chesscom.trim().replace(/^@/, ''), lichess: names.lichess.trim().replace(/^@/, '') };
     if (!accounts.chesscom && !accounts.lichess) { setErrors([t('needName')]); return; }
     update({ accounts });
-    setErrors([]); setBusy(t('loading', { n: 0 }));
+    setErrors([]); setBlocked(false); setBusy(t('loading', { n: 0 }));
     const count = [0, 0];
     const show = (i: number) => (n: number) => { count[i] = n; setBusy(t('loading', { n: count[0] + count[1] })); };
     const jobs: [string, Promise<Game[]>][] = [];
@@ -44,13 +51,15 @@ export function Games({ s, saved }: { s: State; saved: ReturnType<typeof useStor
       else bad.push(t(`err_${r.reason instanceof ImportError ? r.reason.code : 'network'}` as Key, { w: jobs[i][0] }));
     });
     setErrors(bad);
+    // A bot check at Chess.com looks like a network failure from here, so offer another way in.
+    setBlocked(results.some((r, i) => jobs[i][0] === 'Chess.com' && r.status === 'rejected' && r.reason?.code !== 'notfound' && r.reason?.code !== 'empty'));
     try { if (games.length) await digest(games); } catch { setErrors([...bad, t('err_network', { w: 'Openbook' })]); }
     setBusy('');
   };
 
   const file = async (f?: File) => {
     if (!f) return;
-    setErrors([]);
+    setErrors([]); setBlocked(false);
     const games = fromPgn(await f.text(), Object.values(s.accounts).filter(Boolean));
     if (!games.length) { setErrors([t('err_pgn')]); return; }
     setBusy(t('analysing', { n: 0, t: games.length }));
@@ -78,6 +87,11 @@ export function Games({ s, saved }: { s: State; saved: ReturnType<typeof useStor
         </form>
       ) : <p class="lead">{t('basedOn', { n: report!.games })}　<button class="text" onClick={() => setForm(true)}>{t('redo')}</button></p>}
       {errors.map((e) => <p key={e} class="msg bad" role="alert">{e}</p>)}
+      {blocked && <div class="fallback"><p>{t('ccFallback')}</p>
+        {lastMonths(3).map((m) => (
+          <a key={m} class="btn" target="_blank" rel="noreferrer" href={`https://api.chess.com/pub/player/${encodeURIComponent(s.accounts.chesscom.toLowerCase())}/games/${m}/pgn`}>{m}</a>
+        ))}
+      </div>}
 
       {report && <>
         {report.slips.length > 0 && <>

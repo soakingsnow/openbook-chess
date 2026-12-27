@@ -111,6 +111,8 @@ textarea { resize: vertical }
 .filebtn { min-height: 44px; place-content: center; text-align: center; color: var(--azure); cursor: pointer; position: relative }
 .filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer }
 .filebtn:focus-within { outline: 3px solid var(--gamboge); border-radius: 10px }
+.fallback { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 620px }
+.fallback p { grid-column: 1 / -1 }
 .msg { font-weight: 600; margin: 8px 0 }
 .msg.bad { color: var(--cinnabar) }
 .msg.good { color: var(--malachite) }
