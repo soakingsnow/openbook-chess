@@ -7,6 +7,7 @@ import { analyse, nameOf, type Eco } from '../src/lib/analyse';
 import { cleanSans, fensOf, fitting, isMine, parseMoves, posKey } from '../src/lib/chess';
 import { fromChessCom, fromLichess, fromPgn } from '../src/lib/import';
 import { grade, INTERVALS, today } from '../src/lib/srs';
+import { completed, expectedSans, isStageDue, judge, openLines } from '../src/lib/mixed';
 
 const eco: Eco = JSON.parse(fs.readFileSync('src/data/generated/eco.json', 'utf8'));
 const all = courses as Course[];
@@ -105,5 +106,58 @@ describe('training', () => {
   });
   it('uses the local calendar day', () => {
     expect(today(new Date(2026, 0, 2, 0, 5)) - today(new Date(2026, 0, 1, 23, 55))).toBe(1);
+  });
+});
+
+describe('mixed review', () => {
+  const vienna = all.find((c) => c.id === 'vienna')!;
+  const line = (id: string) => vienna.lines.find((l) => l.id === id)!;
+
+  it('tests every line of every course exactly once', () => {
+    for (const course of all) for (let seed = 0; seed < 5; seed++) {
+      let pool = course.lines, rounds = 0;
+      const seen: string[] = [];
+      while (pool.length) {
+        const played: string[] = [];
+        for (let open = openLines(pool, played); open.length; open = openLines(pool, played)) {
+          const san = open[(seed + rounds + played.length) % open.length].moves[played.length].san;
+          expect(judge(pool, course.lines, played, san)).toBe('ok');
+          played.push(san);
+        }
+        const done = completed(pool, played);
+        expect(done.length, course.id).toBeGreaterThan(0);
+        seen.push(...done.map((l) => l.id));
+        pool = pool.filter((l) => !done.includes(l));
+        expect(++rounds).toBeLessThanOrEqual(course.lines.length);
+      }
+      expect(seen.sort()).toEqual(course.lines.map((l) => l.id).sort());
+    }
+  });
+  it('accepts a move from an already tested line as known, not wrong', () => {
+    const italian = all.find((c) => c.id === 'italian')!;
+    const [slow, centre] = ['pianissimo', 'center'].map((id) => italian.lines.find((l) => l.id === id)!);
+    const played = 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6'.split(' ');
+    expect(judge([slow, centre], [slow, centre], played, 'd3')).toBe('ok');
+    expect(judge([centre], [slow, centre], played, 'd3')).toBe('known');
+    expect(judge([centre], [centre], played, 'd3')).toBe('wrong');
+    expect(expectedSans([slow, centre], played)).toBe('d3 / d4');
+  });
+  it('only lets the opponent play lines that are in the review', () => {
+    const pool = [line('gambit'), line('accepted'), line('qg4')];
+    const replies = (played: string) => new Set(openLines(pool, played.split(' ')).map((l) => l.moves[played.split(' ').length].san));
+    expect(replies('e4 e5 Nc3')).toEqual(new Set(['Nf6', 'Nc6']));
+    expect(replies('e4 e5 Nc3 Nf6 f4')).toEqual(new Set(['d5', 'exf4']));
+    expect(replies('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4')).toEqual(new Set(['g6'])); // the trap line was not learned
+  });
+  it('counts a line that is the start of a longer one', () => {
+    const long = line('gambit'), short = { ...long, id: 'short', moves: long.moves.slice(0, 5) };
+    expect(completed([short, long], long.moves.map((m) => m.san)).map((l) => l.id)).toEqual(['short', 'gambit']);
+  });
+  it('asks for a stage review after new lines or a week', () => {
+    expect(isStageDue(1, undefined, 10)).toBe(false);
+    expect(isStageDue(2, undefined, 10)).toBe(true);
+    expect(isStageDue(2, { day: 10, lines: 2 }, 12)).toBe(false);
+    expect(isStageDue(3, { day: 10, lines: 2 }, 12)).toBe(true);
+    expect(isStageDue(2, { day: 10, lines: 2 }, 17)).toBe(true);
   });
 });

@@ -36,6 +36,6 @@ export function Seg<T extends string>({ label, value, options, onChange }: {
 }
 
 /** Small squares, one per line of a course: filled when learned, ringed when due. */
-export function Pips({ states }: { states: ('new' | 'ok' | 'due')[] }) {
+export function Pips({ states }: { states: ('new' | 'ok' | 'due' | 'bad')[] }) {
   return <span class="pips" aria-hidden="true">{states.map((s, i) => <i key={i} class={s} />)}</span>;
 }

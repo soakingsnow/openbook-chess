@@ -83,6 +83,7 @@ button.text { background: none; min-height: 44px; padding: 0 4px; color: var(--a
 .pips i { width: 12px; height: 12px; border-radius: 3px; background: var(--line) }
 .pips .ok { background: var(--malachite) }
 .pips .due { background: var(--gamboge) }
+.pips .bad { background: var(--cinnabar) }
 .detail { padding: 0 0 20px }
 .detail .acts { margin-top: 2px }
 .detail p { max-width: 62ch }
@@ -142,6 +143,13 @@ textarea { resize: vertical }
 .on-l { color: light-dark(#5c7aa3, #41597c) }
 .on-d { color: #eef2f8 }
 .hero .co, .slips .co { display: none }
+
+/* mixed review result */
+.result .trainbar { margin: 0 -12px 20px; padding-top: calc(6px + env(safe-area-inset-top)) }
+.result h1 { margin-bottom: 16px }
+.result h1.good { color: var(--malachite) }
+.talk .row.link { margin: 0; min-height: 52px; border-radius: 10px }
+.result .row button { min-height: 44px; flex: none }
 
 /* trainer */
 .train { min-height: 100dvh; display: flex; flex-direction: column; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom) }

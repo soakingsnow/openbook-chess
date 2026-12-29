@@ -4,6 +4,7 @@ import courseData from '../data/generated/courses.json';
 import ecoUrl from '../data/generated/eco.json?url';
 import { grade, today, type Progress } from './srs';
 import type { Report } from './analyse';
+import { isStageDue, learnedIn, type MixedRecord } from './mixed';
 
 export interface CustomLine { id: string; side: Side; name: string; moves: Line['moves'] }
 
@@ -16,6 +17,8 @@ export interface State {
   /** local day number -> lines trained */
   days: Record<number, number>;
   custom: CustomLine[];
+  /** course id -> last complete mixed review */
+  mixed: Record<string, MixedRecord>;
 }
 
 const KEY = 'openbook.v1';
@@ -23,7 +26,7 @@ const GAMES = 'openbook.games.v1';
 
 const fresh = (): State => ({
   lang: (typeof navigator !== 'undefined' && navigator.language.toLowerCase().startsWith('zh')) ? 'zh' : 'en',
-  theme: 'auto', accounts: { chesscom: '', lichess: '' }, active: [], progress: {}, days: {}, custom: [],
+  theme: 'auto', accounts: { chesscom: '', lichess: '' }, active: [], progress: {}, days: {}, custom: [], mixed: {},
 });
 
 function read<T>(key: string): T | null {
@@ -98,6 +101,14 @@ export function record(item: Item, mistakes: number) {
     active: state.active.includes(item.course.id) ? state.active : [...state.active, item.course.id],
   });
 }
+
+export function recordMixed(course: Course, lines: number) {
+  update({ mixed: { ...state.mixed, [course.id]: { day: today(), lines } } });
+}
+
+/** Openings with enough learned lines that are ready for a stage review. */
+export const stageDue = (s: State): Course[] => s.active.map((id) => findCourse(s, id))
+  .filter((c): c is Course => !!c && isStageDue(learnedIn(c, s.progress).length, s.mixed[c.id], today()));
 
 export function streak(s: State): number {
   let d = today(), n = 0;

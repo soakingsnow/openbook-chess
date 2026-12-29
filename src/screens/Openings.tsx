@@ -5,6 +5,7 @@ import { Icon, Pips, Top } from '../components/ui';
 import { fensOf, moveNo } from '../lib/chess';
 import { COURSES, customCourses, getGames, nextNew, update, type State } from '../lib/store';
 import { today } from '../lib/srs';
+import { learnedIn } from '../lib/mixed';
 import { train } from '../session';
 import { t, tn, type Key } from '../i18n';
 
@@ -50,6 +51,7 @@ export function Openings({ s }: { s: State }) {
 
 export function CoursePage({ s, course }: { s: State; course: Course }) {
   const next = nextNew(s, course.id);
+  const known = learnedIn(course, s.progress).length;
   const [open, setOpen] = useState<string | null>(next?.line.id ?? null);
   const shown = course.lines.find((l) => l.id === open) ?? course.lines[0];
   const fens = fensOf(shown.moves);
@@ -64,9 +66,10 @@ export function CoursePage({ s, course }: { s: State; course: Course }) {
           <p class="lead">{course.intro[s.lang]}</p>
           <div class="acts">
             {next && <button class="primary" onClick={() => train({ mode: 'learn', queue: [next], back: '' })}>{t('learnNextLine')}</button>}
-            <button class={next ? '' : 'primary'} onClick={() => train({ mode: 'drill', course, back: '' })}>{t('drill')}</button>
+            {known > 1 && <button class={next ? '' : 'primary'} onClick={() => train({ mode: 'mixed', course, back: '' })}>{t('mixedN', { n: known })}</button>}
           </div>
-          <p class="fine">{t('drillText')}</p>
+          <p class="fine">{known > 1 ? t('mixedText', { n: known }) : course.lines.length > 1 && t('mixedLocked')}</p>
+          <button class="text" onClick={() => train({ mode: 'drill', course, back: '' })}>{t('drill')}</button>
           <ul class="list lines">
             {course.lines.map((l) => <LineRow key={l.id} s={s} course={course} line={l} open={open === l.id} toggle={() => setOpen(open === l.id ? null : l.id)} />)}
           </ul>

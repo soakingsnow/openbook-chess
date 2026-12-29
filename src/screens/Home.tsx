@@ -1,8 +1,9 @@
 import { Board } from '../components/Board';
 import { Icon, Pips } from '../components/ui';
 import { fensOf } from '../lib/chess';
-import { COURSES, dueItems, findCourse, nextNew, streak, type State } from '../lib/store';
+import { COURSES, dueItems, findCourse, nextNew, stageDue, streak, type State } from '../lib/store';
 import { today } from '../lib/srs';
+import { learnedIn } from '../lib/mixed';
 import { train } from '../session';
 import { t, tn } from '../i18n';
 import { lineStates } from './Openings';
@@ -49,6 +50,11 @@ export function Home({ s }: { s: State }) {
           <div><dt>{t('learned')}</dt><dd>{learned}</dd></div>
           <div><dt>{t('today')}</dt><dd>{s.days[today()] ?? 0}</dd></div>
         </dl>
+        {stageDue(s).slice(0, 2).map((c) => (
+          <button key={c.id} class="row link" onClick={() => train({ mode: 'mixed', course: c, back: '' })}>
+            <span><b>{t('mixed')}</b><small>{t('mixedPrompt', { c: c.name[s.lang], n: learnedIn(c, s.progress).length })}</small></span><Icon name="next" />
+          </button>
+        ))}
         {due.length > 0 && fresh && (
           <button class="row link" onClick={() => train({ mode: 'learn', queue: [fresh], back: '' })}>
             <span><b>{t('learnNext')}</b><small>{fresh.course.name[s.lang]}・{fresh.line.name[s.lang]}</small></span><Icon name="next" />
